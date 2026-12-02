@@ -1,0 +1,8 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /login.php
+Disallow: /includes/
+Disallow: /api/
+
+# Al publicar, reemplazá TU-DOMINIO por la dirección real del sitio:
+# Sitemap: https://TU-DOMINIO/sitemap.php
