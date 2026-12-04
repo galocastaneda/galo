@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8">
+<style>html,body{margin:0;background:#000}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script>
+const W = 1080, H = 1920;
+const c = document.getElementById('c');
+const g = c.getContext('2d');
+const GOLD = '#e2b866', INK = '#0e0f12', PAPER = '#f4efe6', DUST = '#9a8f7c', MUTED = '#8b8f98';
+const FONT = 'Inter, "Inter Display", sans-serif';
+
+// ---------- helpers ----------
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const easeOut = x => 1 - Math.pow(1 - clamp(x), 3);
+const easeInOut = x => { x = clamp(x); return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+// visibility envelope: fades in at a, out at b
+function env(t, a, b, d = .35) { return clamp((t - a) / d) * clamp((b - t) / d); }
+function rng(seed) { let s = seed >>> 0; return () => { s = (s * 1664525 + 1013904223) >>> 0; return s / 4294967296; }; }
+
+function bg(t) {
+  const gr = g.createRadialGradient(W / 2, H * .42, 80, W / 2, H * .42, H * .8);
+  gr.addColorStop(0, '#1d1f25'); gr.addColorStop(1, INK);
+  g.fillStyle = gr; g.fillRect(0, 0, W, H);
+}
+function brandBar(alpha = 1) {
+  g.save(); g.globalAlpha = alpha;
+  g.fillStyle = GOLD; g.font = `800 40px ${FONT}`; g.textAlign = 'center';
+  g.letterSpacing = '10px';
+  g.fillText('NÖR DETAILING', W / 2, 140);
+  g.restore();
+}
+function text(str, x, y, size, color = PAPER, weight = 800, alpha = 1, align = 'center', maxW = 940, lh = 1.12) {
+  g.save(); g.globalAlpha = clamp(alpha); g.fillStyle = color; g.textAlign = align; g.textBaseline = 'middle';
+  g.font = `${weight} ${size}px ${FONT}`;
+  const lines = [];
+  for (const para of str.split('\n')) {
+    let line = '';
+    for (const w of para.split(' ')) {
+      const test = line ? line + ' ' + w : w;
+      if (g.measureText(test).width > maxW && line) { lines.push(line); line = w; } else line = test;
+    }
+    lines.push(line);
+  }
+  const total = (lines.length - 1) * size * lh;
+  lines.forEach((l, i) => g.fillText(l, x, y - total / 2 + i * size * lh));
+  g.restore();
+}
+// text that slides up while fading in
+function popText(t, a, b, str, y, size, color, weight) {
+  const e = env(t, a, b);
+  text(str, W / 2, y + (1 - easeOut((t - a) / .45)) * 60, size, color, weight, e);
+}
+function pill(x, y, w, h, fill, alpha = 1) {
+  g.save(); g.globalAlpha = alpha; g.fillStyle = fill;
+  g.beginPath(); g.roundRect(x - w / 2, y - h / 2, w, h, h / 2); g.fill(); g.restore();
+}
+
+// detailing brush: (x,y) = bristle tip centre
+function brush(x, y, ang, s = 1, handle = '#c9a25a', bristle = '#efe6d6') {
+  g.save(); g.translate(x, y); g.rotate(ang); g.scale(s, s);
+  // bristles
+  g.fillStyle = bristle;
+  g.beginPath(); g.moveTo(-34, 0); g.quadraticCurveTo(0, 14, 34, 0); g.lineTo(26, -90); g.lineTo(-26, -90); g.closePath(); g.fill();
+  g.strokeStyle = 'rgba(0,0,0,.12)'; g.lineWidth = 2;
+  for (let i = -24; i <= 24; i += 8) { g.beginPath(); g.moveTo(i, 4); g.lineTo(i * .8, -88); g.stroke(); }
+  // ferrule
+  const fg = g.createLinearGradient(-30, 0, 30, 0); fg.addColorStop(0, '#8d939c'); fg.addColorStop(.5, '#e7ebf0'); fg.addColorStop(1, '#7c828b');
+  g.fillStyle = fg; g.beginPath(); g.roundRect(-28, -150, 56, 64, 6); g.fill();
+  g.fillStyle = 'rgba(0,0,0,.25)'; g.fillRect(-28, -128, 56, 4); g.fillRect(-28, -112, 56, 4);
+  // handle
+  g.fillStyle = handle; g.beginPath(); g.moveTo(-24, -150); g.lineTo(24, -150); g.quadraticCurveTo(30, -300, 16, -400); g.quadraticCurveTo(0, -420, -16, -400); g.quadraticCurveTo(-30, -300, -24, -150); g.fill();
+  g.fillStyle = 'rgba(255,255,255,.18)'; g.fillRect(-14, -380, 7, 220);
+  g.restore();
+}
+
+// dust field: particles inside a box; cleared where brush has passed (x < clearX)
+function dust(seed, box, clearX, n = 260, color = DUST) {
+  const r = rng(seed);
+  for (let i = 0; i < n; i++) {
+    const px = box.x + r() * box.w, py = box.y + r() * box.h, rad = 2 + r() * 6, vy = r();
+    let a = .85, dx = 0, dy = 0;
+    if (px < clearX) { const k = clamp((clearX - px) / 160); a = .85 * (1 - k); dx = k * 70; dy = -k * 120 * (.4 + vy); }
+    if (a <= .01) continue;
+    g.globalAlpha = a; g.fillStyle = color;
+    g.beginPath(); g.arc(px + dx, py + dy, rad, 0, Math.PI * 2); g.fill();
+  }
+  g.globalAlpha = 1;
+}
+
+// ---------- scene props ----------
+function vent(cx, cy) {
+  g.fillStyle = '#25272d'; g.beginPath(); g.roundRect(cx - 380, cy - 230, 760, 460, 40); g.fill();
+  g.strokeStyle = '#3b3e46'; g.lineWidth = 6; g.stroke();
+  for (let i = 0; i < 6; i++) {
+    const y = cy - 175 + i * 70;
+    g.fillStyle = '#121317'; g.beginPath(); g.roundRect(cx - 330, y, 660, 34, 10); g.fill();
+    g.fillStyle = '#4a4e57'; g.fillRect(cx - 330, y, 660, 6);
+  }
+}
+function seat(cx, cy) {
+  g.fillStyle = '#3a2a22'; g.beginPath(); g.roundRect(cx - 380, cy - 240, 760, 480, 70); g.fill();
+  g.fillStyle = '#4a372c'; g.beginPath(); g.roundRect(cx - 330, cy - 190, 660, 380, 50); g.fill();
+  g.setLineDash([22, 16]); g.strokeStyle = '#c9a77d'; g.lineWidth = 5;
+  g.beginPath(); g.roundRect(cx - 300, cy - 160, 600, 320, 40); g.stroke();
+  g.beginPath(); g.moveTo(cx, cy - 160); g.lineTo(cx, cy + 160); g.stroke(); g.setLineDash([]);
+}
+function dash(cx, cy) {
+  g.fillStyle = '#202227'; g.beginPath(); g.roundRect(cx - 380, cy - 230, 760, 460, 40); g.fill();
+  for (let r = 0; r < 2; r++) for (let i = 0; i < 4; i++) {
+    const x = cx - 255 + i * 170, y = cy - 85 + r * 170;
+    g.fillStyle = '#121317'; g.beginPath(); g.arc(x, y, 62, 0, Math.PI * 2); g.fill();
+    g.strokeStyle = '#555963'; g.lineWidth = 5; g.stroke();
+    g.fillStyle = '#e2b866'; g.globalAlpha = .7; g.beginPath(); g.arc(x, y - 30, 6, 0, Math.PI * 2); g.fill(); g.globalAlpha = 1;
+  }
+}
+
+// the kit: brushes fanned + towels
+function kit(cx, cy, p, s = 1) {
+  g.save(); g.translate(cx, cy); g.scale(s, s);
+  // case
+  g.fillStyle = '#17181c'; g.beginPath(); g.roundRect(-430, -40, 860, 420, 40); g.fill();
+  g.strokeStyle = GOLD; g.lineWidth = 4; g.stroke();
+  g.fillStyle = GOLD; g.font = `800 44px ${FONT}`; g.textAlign = 'center'; g.fillText('NÖR', 0, 330);
+  // towels
+  g.fillStyle = '#2f6fb0'; g.beginPath(); g.roundRect(-380, 120, 330, 150, 24); g.fill();
+  g.fillStyle = '#d8d2c6'; g.beginPath(); g.roundRect(50, 120, 330, 150, 24); g.fill();
+  g.fillStyle = 'rgba(255,255,255,.15)'; for (let i = 0; i < 6; i++) { g.fillRect(-370 + i * 52, 130, 4, 130); g.fillRect(60 + i * 52, 130, 4, 130); }
+  // brushes rising
+  const cols = ['#c9a25a', '#d94a3d', '#2b2d33', '#c9a25a', '#3d7a5a', '#2b2d33', '#d94a3d'];
+  for (let i = 0; i < 7; i++) {
+    const k = easeOut((p - i * .07) * 2.2);
+    const ang = (i - 3) * .17;
+    g.save(); g.translate((i - 3) * 95, 60 - k * 120); g.rotate(Math.PI + ang);
+    brush(0, 0, 0, .78 - Math.abs(i - 3) * .03, cols[i]);
+    g.restore();
+  }
+  g.restore();
+}
+
+function giftBox(cx, cy, open) {
+  // box body
+  g.fillStyle = '#7a1f24'; g.beginPath(); g.roundRect(cx - 300, cy - 40, 600, 420, 24); g.fill();
+  g.fillStyle = GOLD; g.fillRect(cx - 40, cy - 40, 80, 420);
+  // lid
+  g.save(); g.globalAlpha = 1 - clamp(open * 1.4); g.translate(cx + open * 700, cy - 40 - open * 900); g.rotate(open * .9);
+  g.fillStyle = '#8f262c'; g.beginPath(); g.roundRect(-330, -90, 660, 110, 20); g.fill();
+  g.fillStyle = GOLD; g.fillRect(-40, -90, 80, 110);
+  // bow
+  g.beginPath(); g.ellipse(-80, -110, 90, 50, -.4, 0, Math.PI * 2); g.ellipse(80, -110, 90, 50, .4, 0, Math.PI * 2); g.fill();
+  g.restore();
+}
+
+function cta(t, a, price, sub) {
+  const e = env(t, a, 99);
+  pill(W / 2, 1450, 760, 150, GOLD, e);
+  text('KIT NÖR ' + price, W / 2, 1450, 62, INK, 900, e);
+  text(sub, W / 2, 1610, 44, PAPER, 600, e);
+  text('WhatsApp 2984 886190', W / 2, 1690, 40, MUTED, 500, e);
+}
+
+// ---------- videos ----------
+const VIDEOS = {
+  // A: satisfying, 15 s
+  A: { dur: 15, draw(t) {
+    bg(t); brandBar();
+    // hook
+    popText(t, 0, 2.6, 'El polvo que tu aspiradora NO saca', 420, 96, PAPER, 900);
+    // three cleaning shots, 2.2 s each from 2.4
+    const shots = [[vent, 'Rejillas', 11], [seat, 'Costuras', 22], [dash, 'Tablero', 33]];
+    shots.forEach(([prop, label, seed], i) => {
+      const a = (i === 0 ? 0 : 2.4 + i * 2.2), b = 2.4 + (i + 1) * 2.2;
+      const e = env(t, a, b, .25); if (e <= 0) return;
+      g.save(); g.globalAlpha = e;
+      const cy = 1020; prop(W / 2, cy);
+      const sweep = easeInOut((t - (2.4 + i * 2.2) - .2) / 1.7);
+      const bx = W / 2 - 460 + sweep * 920;
+      dust(seed, { x: W / 2 - 360, y: cy - 210, w: 720, h: 420 }, t < 2.4 ? -1 : bx);
+      if (t > 2.4) brush(bx, cy + 30 + Math.sin(t * 30) * 12, .35 + Math.sin(t * 15) * .08, 1.1);
+      g.restore();
+      if (t > 2.4) { pill(W / 2, 1480, 380, 100, 'rgba(226,184,102,.15)', e); text(label, W / 2, 1480, 50, GOLD, 800, e); }
+    });
+    // kit reveal 9–13
+    const ek = env(t, 9, 13.3);
+    if (ek > 0) {
+      g.save(); g.globalAlpha = ek; kit(W / 2, 880, (t - 9) / 1.6, 1); g.restore();
+      popText(t, 9.3, 13.3, 'El kit que usamos en el taller, ahora para tu auto', 420, 78, PAPER, 900);
+    }
+    // CTA 13–15
+    if (t > 13) { popText(t, 13, 99, 'Dejá el interior como recién detallado', 600, 80, PAPER, 900); g.save(); g.globalAlpha = env(t, 13, 99); kit(W / 2, 980, 1, .6); g.restore(); cta(t, 13.2, 'desde $34.900', 'Link en el perfil'); }
+  }},
+
+  // B: bold claim, 12 s
+  B: { dur: 12, draw(t) {
+    bg(t); brandBar();
+    popText(t, 0, 3.2, 'Si limpiás el auto con un trapo...', 800, 110, PAPER, 900);
+    popText(t, 1.4, 3.2, '...estás moviendo la mugre de lugar.', 1150, 96, GOLD, 900);
+    // split demo 3–8.4
+    const e = env(t, 3, 8.4);
+    if (e > 0) {
+      g.save(); g.globalAlpha = e;
+      const p = easeInOut((t - 3.4) / 3.6);
+      for (const [side, label, good] of [[0, 'TRAPO', false], [1, 'PINCEL', true]]) {
+        const cx = side ? 810 : 270, cy = 960;
+        g.fillStyle = '#25272d'; g.beginPath(); g.roundRect(cx - 240, cy - 330, 480, 660, 30); g.fill();
+        for (let i = 0; i < 7; i++) { g.fillStyle = '#121317'; g.beginPath(); g.roundRect(cx - 200, cy - 280 + i * 85, 400, 36, 10); g.fill(); }
+        const box = { x: cx - 210, y: cy - 290, w: 420, h: 580 };
+        const by = cy - 300 + p * 640;
+        // dust: brush removes it, rag only pushes it down
+        const r = rng(side ? 7 : 7);
+        for (let i = 0; i < 220; i++) {
+          let px = box.x + r() * box.w, py = box.y + r() * box.h; const rad = 2 + r() * 6;
+          let a = .85;
+          if (py < by) {
+            if (good) { const k = clamp((by - py) / 140); a *= 1 - k; px += k * 60; }
+            else { py = Math.min(by + 10 + r() * 50, box.y + box.h); }
+          }
+          if (a <= .01) continue; g.globalAlpha = a * e; g.fillStyle = DUST; g.beginPath(); g.arc(px, py, rad, 0, 7); g.fill();
+        }
+        g.globalAlpha = e;
+        if (good) brush(cx + Math.sin(t * 28) * 30, by, Math.PI / 2 * .0 + .25, .9);
+        else { g.fillStyle = '#c94a3d'; g.beginPath(); g.roundRect(cx - 170 + Math.sin(t * 9) * 40, by - 50, 340, 100, 30); g.fill(); g.fillStyle = 'rgba(0,0,0,.2)'; for (let k = 0; k < 6; k++) g.fillRect(cx - 150 + k * 55 + Math.sin(t * 9) * 40, by - 40, 6, 80); }
+        text(label, cx, cy - 470, 60, good ? GOLD : '#e06b5f', 900, e);
+        if (t > 7) text(good ? 'Limpio' : 'Sigue sucio', cx, cy + 420, 52, good ? GOLD : '#e06b5f', 800, env(t, 7, 8.4));
+      }
+      g.restore();
+    }
+    // close 8.4–12
+    if (t > 8.4) {
+      popText(t, 8.4, 99, 'Soy detailer en Roca.', 470, 96, PAPER, 900);
+      popText(t, 8.9, 99, 'Este es el kit que uso.', 720, 96, GOLD, 900);
+      g.save(); g.globalAlpha = env(t, 9.2, 99); kit(W / 2, 1030, (t - 9.2) / 1.4, .62); g.restore();
+      cta(t, 9.8, 'desde $34.900', 'Te lo dejo en el link');
+    }
+  }},
+
+  // C: Christmas gift, 10 s
+  C: { dur: 10, draw(t) {
+    bg(t); brandBar();
+    // snow
+    const r = rng(99);
+    for (let i = 0; i < 90; i++) { const x = r() * W, sp = 40 + r() * 80, y = (r() * H + t * sp) % H, rad = 2 + r() * 4; g.globalAlpha = .35; g.fillStyle = '#fff'; g.beginPath(); g.arc(x + Math.sin(t + i) * 12, y, rad, 0, 7); g.fill(); }
+    g.globalAlpha = 1;
+    popText(t, .2, 99, 'El regalo para el que ama su auto', 400, 100, PAPER, 900);
+    const open = easeInOut((t - 1.8) / 1.2);
+    // kit rises out of the box
+    if (t > 2.2) { g.save(); g.globalAlpha = clamp((t - 2.2) / .4); kit(W / 2, 1010 - easeOut((t - 2.2) / 1.4) * 260, (t - 2.4) / 1.4, .72); g.restore(); }
+    giftBox(W / 2, 1060, open);
+    // prices
+    const ep = env(t, 4.6, 99);
+    if (ep > 0) {
+      for (const [i, name, price, sub] of [[0, 'Básico', '$34.900', '7 pinceles + 2 microfibras'], [1, 'Completo', '$59.900', '+ gel, spray, toalla y bolso']]) {
+        const x = i ? 790 : 290, y = 1600 + (1 - easeOut((t - 4.6 - i * .25) / .5)) * 80;
+        g.save(); g.globalAlpha = clamp((t - 4.6 - i * .25) / .4);
+        g.fillStyle = i ? GOLD : '#22242a'; g.beginPath(); g.roundRect(x - 230, y - 130, 460, 260, 30); g.fill();
+        g.restore();
+        const a = clamp((t - 4.6 - i * .25) / .4);
+        text(name, x, y - 70, 44, i ? INK : MUTED, 700, a);
+        text(price, x, y, 76, i ? INK : PAPER, 900, a);
+        text(sub, x, y + 75, 28, i ? INK : MUTED, 600, a, 'center', 420);
+      }
+    }
+    text('Envíos desde General Roca · WhatsApp 2984 886190', W / 2, 1830, 34, MUTED, 600, env(t, 6, 99));
+  }},
+};
+
+window.VIDEOS = VIDEOS;
+window.renderFrame = (id, t) => { g.clearRect(0, 0, W, H); VIDEOS[id].draw(t); };
+</script></body></html>
