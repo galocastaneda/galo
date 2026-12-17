@@ -1,0 +1,1507 @@
+{
+ "4609089AH": {
+  "desc": "Sensor de posición de árbol de levas (CMP)",
+  "veh": "Journey, Charger, 300, Sebring, Magnum 2005-2010",
+  "usd": "58",
+  "reemp": "68407872AA",
+  "nota": ""
+ },
+ "4627742AA": {
+  "desc": "Tensor de correa",
+  "veh": "Jeep / Ram 2013-2023",
+  "usd": "",
+  "reemp": "",
+  "nota": "Reemplazado por 4627742AB"
+ },
+ "4892340AA": {
+  "desc": "Engranaje/piñón árbol de levas admisión izquierdo",
+  "veh": "Motor 2.7L/3.5L V6: Journey, Avenger, Sebring, 300, Charger 2007-2010",
+  "usd": "168",
+  "reemp": "",
+  "nota": "Discontinuado"
+ },
+ "56049429AE": {
+  "desc": "Switch de asiento eléctrico conductor (6 vías)",
+  "veh": "Journey 2010, Charger, Challenger, Caliber",
+  "usd": "225",
+  "reemp": "56049429AF",
+  "nota": ""
+ },
+ "4892341AA": {
+  "desc": "Engranaje/piñón árbol de levas admisión derecho",
+  "veh": "Motor 2.7L V6: Journey, Avenger, Sebring, 300, Charger, Magnum",
+  "usd": "64",
+  "reemp": "",
+  "nota": ""
+ },
+ "4659618": {
+  "desc": "No identificado (posible amortiguador de portón/capot)",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin confirmar"
+ },
+ "5047160AA": {
+  "desc": "Rueda reluctora del cigüeñal",
+  "veh": "Motores 1.8/2.0/2.4 2007-2020 (Journey, Compass, Patriot, Caliber)",
+  "usd": "114",
+  "reemp": "",
+  "nota": "MSRP"
+ },
+ "4792630AA": {
+  "desc": "Carcasa salida de agua (termostato)",
+  "veh": "Sebring / Stratus 2001-2006 motor 2.7L",
+  "usd": "82",
+  "reemp": "",
+  "nota": ""
+ },
+ "4743869AF": {
+  "desc": "Sensor ABS trasero izquierdo",
+  "veh": "Dodge Journey 2010-2020",
+  "usd": "45",
+  "reemp": "",
+  "nota": ""
+ },
+ "68041491AB": {
+  "desc": "Switch multifunción (luces/limpiaparabrisas)",
+  "veh": "Jeep Liberty 2008-2011, Wrangler 2011, Avenger, Chrysler 200",
+  "usd": "123",
+  "reemp": "68041491AD",
+  "nota": ""
+ },
+ "4602544AG": {
+  "desc": "Switch levantavidrios delantero derecho",
+  "veh": "Journey, Grand Caravan, Town & Country, Nitro, Liberty 2007-2012",
+  "usd": "36",
+  "reemp": "",
+  "nota": ""
+ },
+ "1RH64WS2AG": {
+  "desc": "Manija exterior de puerta",
+  "veh": "Dodge Journey 2012-2019, Chrysler 300",
+  "usd": "",
+  "reemp": "",
+  "nota": ""
+ },
+ "05026132AC": {
+  "desc": "Módulo traba de columna de dirección",
+  "veh": "Journey, Avenger, Sebring, Chrysler 200 2007-2019",
+  "usd": "270",
+  "reemp": "",
+  "nota": ""
+ },
+ "4602522AF": {
+  "desc": "Módulo de asiento calefaccionado",
+  "veh": "Journey, Caliber, Avenger, Compass, Patriot, Liberty, Wrangler 2006-2017",
+  "usd": "61",
+  "reemp": "",
+  "nota": ""
+ },
+ "68039179AC": {
+  "desc": "Módulo bomba de combustible con sensor de nivel",
+  "veh": "Dodge Journey 2009-2012",
+  "usd": "381",
+  "reemp": "68039179AF",
+  "nota": ""
+ },
+ "5058402AF": {
+  "desc": "Manguera/caño enfriador de aceite de transmisión",
+  "veh": "Dodge Journey 2013-2014",
+  "usd": "120",
+  "reemp": "5058402AH",
+  "nota": ""
+ },
+ "1HQ16XDVAF": {
+  "desc": "Carcasa salida de aire acondicionado (tablero)",
+  "veh": "Dodge Journey 2009-2010",
+  "usd": "21",
+  "reemp": "",
+  "nota": ""
+ },
+ "82210997AB": {
+  "desc": "Barreros (guardabarros) traseros, par, logo Dodge",
+  "veh": "Dodge Journey 2011-2019",
+  "usd": "55",
+  "reemp": "",
+  "nota": "Accesorio Mopar"
+ },
+ "68155771AF": {
+  "desc": "Módulo de puerta delantera izquierda",
+  "veh": "Journey, 300, Charger, Durango, Grand Cherokee, Ram 2011-2014",
+  "usd": "44",
+  "reemp": "",
+  "nota": ""
+ },
+ "5091031AA": {
+  "desc": "Base de antena con cable y soporte",
+  "veh": "Dodge Journey 2011-2018, Dart",
+  "usd": "150",
+  "reemp": "5091973AC",
+  "nota": ""
+ },
+ "4589913AD": {
+  "desc": "Cerradura/actuador puerta delantera",
+  "veh": "Journey, Charger, Compass, Cherokee, Ram",
+  "usd": "150",
+  "reemp": "4589913AI",
+  "nota": ""
+ },
+ "68051376AI": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web"
+ },
+ "68184745AA": {
+  "desc": "Maza con rodamiento trasera izquierda",
+  "veh": "Dodge Journey 2009-2019",
+  "usd": "245",
+  "reemp": "68184745AB",
+  "nota": ""
+ },
+ "05116279AD": {
+  "desc": "Guardaplast/protector de rueda delantero izquierdo",
+  "veh": "Dodge Journey 2009+",
+  "usd": "",
+  "reemp": " 5116279AE",
+  "nota": ""
+ },
+ "CEBALISIAB": {
+  "desc": "No identificado (código probablemente mal transcripto)",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Revisar código"
+ },
+ "5058566AG": {
+  "desc": "Manguera inferior de radiador (salida)",
+  "veh": "Dodge Journey 2011-2012 2.4L",
+  "usd": "83",
+  "reemp": "5058566AI",
+  "nota": ""
+ },
+ "5178240AB": {
+  "desc": "Bisagra de capot derecha",
+  "veh": "Dodge Journey 2009-2020",
+  "usd": "60",
+  "reemp": "",
+  "nota": ""
+ },
+ "4743864AD": {
+  "desc": "Soporte de cable de freno de mano",
+  "veh": "Dodge Journey 2010-2019",
+  "usd": "18",
+  "reemp": "",
+  "nota": ""
+ },
+ "4800878": {
+  "desc": "Sensor de velocidad de entrada de transmisión",
+  "veh": "Chrysler/Dodge/Jeep 2001-2020 (caja 4 vel.)",
+  "usd": "38",
+  "reemp": "",
+  "nota": ""
+ },
+ "4743869AE": {
+  "desc": "Sensor ABS trasero izquierdo (versión anterior)",
+  "veh": "Dodge Journey 2009-2020",
+  "usd": "45",
+  "reemp": "4743869AF",
+  "nota": ""
+ },
+ "5085823AD": {
+  "desc": "Sensor ABS delantero izquierdo",
+  "veh": "Journey, Avenger, Sebring, Chrysler 200 2007-2020",
+  "usd": "98",
+  "reemp": "",
+  "nota": ""
+ },
+ "5085822AC": {
+  "desc": "Sensor ABS delantero derecho",
+  "veh": "Journey, Avenger, Sebring, Chrysler 200 2007-2020",
+  "usd": "81",
+  "reemp": "5085822AD",
+  "nota": ""
+ },
+ "5191424AA": {
+  "desc": "Juego de aros de pistón (motor completo)",
+  "veh": "Motor 2.4L: Journey, Caliber, Avenger, 200, Compass, Patriot",
+  "usd": "200",
+  "reemp": "",
+  "nota": ""
+ },
+ "68078236AA": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web"
+ },
+ "56054228AB": {
+  "desc": "Sensor de cinturón de seguridad / ocupante",
+  "veh": "Dodge Journey 2011-2019",
+  "usd": "72",
+  "reemp": "",
+  "nota": ""
+ },
+ "5058539AC": {
+  "desc": "Caño de A/C (descarga)",
+  "veh": "Dodge Journey 2009-2020 2.4L",
+  "usd": "87",
+  "reemp": "5058539AD",
+  "nota": ""
+ },
+ "05076867AD": {
+  "desc": "Burlete puerta delantera izquierda",
+  "veh": "Dodge Journey 2009-2020",
+  "usd": "150",
+  "reemp": "",
+  "nota": ""
+ },
+ "68068293AA": {
+  "desc": "No identificado (¿quizás 68069293AA, protector accesorios motor?)",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Revisar código"
+ },
+ "5076871AD": {
+  "desc": "Burlete/canal de vidrio puerta delantera izquierda",
+  "veh": "Dodge Journey 2009-2020",
+  "usd": "9",
+  "reemp": "5076871AF",
+  "nota": ""
+ },
+ "05076862AE": {
+  "desc": "Burlete apertura puerta delantera derecha",
+  "veh": "Dodge Journey 2009-2020",
+  "usd": "110",
+  "reemp": "5076862AG",
+  "nota": ""
+ },
+ "1LRD1XDVAB": {
+  "desc": "No identificado (pieza de tapizado/consola interior)",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web"
+ },
+ "1UL18DX9AA": {
+  "desc": "Tapa lateral asiento conductor (interior)",
+  "veh": "Dodge Journey 2013-2018",
+  "usd": "35",
+  "reemp": "",
+  "nota": ""
+ },
+ "52014516AB": {
+  "desc": "No identificado (serie de refrigeración/radiador)",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web"
+ },
+ "1DQ63BDSAA": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web"
+ },
+ "57010717AG": {
+  "desc": "Faro trasero antiniebla / luz trasera",
+  "veh": "Journey, Compass, Grand Cherokee 2011-2022",
+  "usd": "70",
+  "reemp": "",
+  "nota": "Versión AG no confirmada"
+ },
+ "68088686AB": {
+  "desc": "Bisel/marco faro antiniebla derecho",
+  "veh": "Dodge Journey 2011-2019",
+  "usd": "19",
+  "reemp": "",
+  "nota": ""
+ },
+ "5178151AD": {
+  "desc": "Moldura/aplique de guardabarros izquierdo",
+  "veh": "Dodge Journey 2009-2020",
+  "usd": "45",
+  "reemp": "",
+  "nota": ""
+ },
+ "68042627AA": {
+  "desc": "Alfombrilla de consola central",
+  "veh": "Dodge Journey 2009-2010",
+  "usd": "",
+  "reemp": "",
+  "nota": "Discontinuado"
+ },
+ "4766950AC": {
+  "desc": "Brazo de control inferior trasero",
+  "veh": "Dodge Journey 2009-2020",
+  "usd": "130",
+  "reemp": "",
+  "nota": ""
+ },
+ "4766562AB": {
+  "desc": "Mangueta trasera derecha",
+  "veh": "Dodge Journey 2009-2010",
+  "usd": "617",
+  "reemp": "",
+  "nota": ""
+ },
+ "4766563AB": {
+  "desc": "Mangueta trasera izquierda",
+  "veh": "Dodge Journey 2009-2010",
+  "usd": "617",
+  "reemp": "",
+  "nota": ""
+ },
+ "05171101AB": {
+  "desc": "Mangueta delantera izquierda",
+  "veh": "Dodge Journey",
+  "usd": "281",
+  "reemp": "5171101AC",
+  "nota": ""
+ },
+ "68P43734AA": {
+  "desc": "No identificado (código 68P = manual/literatura)",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web"
+ },
+ "68211336AB": {
+  "desc": "Bocina con soporte",
+  "veh": "Dodge Journey 2014-2017",
+  "usd": "50",
+  "reemp": "68211336AC",
+  "nota": ""
+ },
+ "68078768AC": {
+  "desc": "Sensor de presión de neumáticos (TPMS)",
+  "veh": "Journey, Caliber, 300, Charger, Grand Caravan, Compass, Patriot 2006-2013",
+  "usd": "74",
+  "reemp": "",
+  "nota": "Discontinuado"
+ },
+ "5178368AB": {
+  "desc": "Tapa de barra de techo derecha",
+  "veh": "Dodge Journey 2009-2020",
+  "usd": "23",
+  "reemp": "",
+  "nota": ""
+ },
+ "05015965AA": {
+  "desc": "Disco de freno",
+  "veh": "Jeep Cherokee XJ, Grand Cherokee ZJ, Wrangler 1991-1999",
+  "usd": "98",
+  "reemp": "",
+  "nota": ""
+ },
+ "55369563AE": {
+  "desc": "Bisagra de capot izquierda",
+  "veh": "Jeep Grand Cherokee 2011+, Dodge Durango 2011+",
+  "usd": "50",
+  "reemp": "",
+  "nota": ""
+ },
+ "53054631AB": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web"
+ },
+ "52089275AB": {
+  "desc": "Disco de freno trasero",
+  "veh": "Jeep Grand Cherokee WK 2005-2010, Commander",
+  "usd": "90",
+  "reemp": "",
+  "nota": ""
+ },
+ "55360694": {
+  "desc": "Refuerzo cerradura de capot (soporte central)",
+  "veh": "Jeep Liberty 2005-2007",
+  "usd": "",
+  "reemp": "",
+  "nota": "Discontinuado (55360694AB)"
+ },
+ "52088682AB": {
+  "desc": "Brazo de control inferior trasero",
+  "veh": "Jeep Liberty KJ 2002-2007",
+  "usd": "55",
+  "reemp": "52088682AC",
+  "nota": ""
+ },
+ "52089629AB": {
+  "desc": "Brazo de control superior trasero",
+  "veh": "Jeep Grand Cherokee WK 2005-2010, Commander",
+  "usd": "115",
+  "reemp": "52089629AC",
+  "nota": ""
+ },
+ "68051198AE": {
+  "desc": "Soporte suspensión delantera derecha",
+  "veh": "Jeep Grand Cherokee WK2 / Durango 2011-2017",
+  "usd": "209",
+  "reemp": "68051198AF",
+  "nota": ""
+ },
+ "04656359AH": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web"
+ },
+ "5134992AA-5134991AA": {
+  "desc": "Bujes de brazo de control delantero (superior/inferior)",
+  "veh": "Jeep Wrangler TJ / Cherokee XJ 2001-2006",
+  "usd": "36",
+  "reemp": "",
+  "nota": ""
+ },
+ "52088242-001": {
+  "desc": "Brazo pitman (dirección)",
+  "veh": "Jeep Grand Cherokee WJ 2001-2004",
+  "usd": "145",
+  "reemp": "",
+  "nota": ""
+ },
+ "52019201AC": {
+  "desc": "Soporte de motor izquierdo",
+  "veh": "Jeep Cherokee XJ 2000-2001 4.0L",
+  "usd": "",
+  "reemp": "",
+  "nota": "Discontinuado"
+ },
+ "5093911AA": {
+  "desc": "Bomba de agua",
+  "veh": "Jeep Liberty KJ 2004 3.7L/2.4L",
+  "usd": "",
+  "reemp": "",
+  "nota": ""
+ },
+ "55369195AC": {
+  "desc": "Bisagra de puerta superior",
+  "veh": "Jeep Grand Cherokee / Commander",
+  "usd": "70",
+  "reemp": "55369195AD",
+  "nota": ""
+ },
+ "4883834AA": {
+  "desc": "Depósito recuperador de refrigerante",
+  "veh": "Jeep Grand Cherokee ZJ/WJ",
+  "usd": "",
+  "reemp": "",
+  "nota": ""
+ },
+ "68044442AB": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web"
+ },
+ "82209769": {
+  "desc": "Kit cableado enganche de trailer (7 pines)",
+  "veh": "Dodge Ram",
+  "usd": "114",
+  "reemp": "82209769AB",
+  "nota": "Discontinuado"
+ },
+ "55394042AE": {
+  "desc": "Burlete inferior puerta delantera derecha",
+  "veh": "Jeep Grand Cherokee WK 2005-2010",
+  "usd": "96",
+  "reemp": "",
+  "nota": ""
+ },
+ "55397454AI": {
+  "desc": "Burlete superior de parabrisas",
+  "veh": "Jeep Wrangler JK 2007-2018",
+  "usd": "109",
+  "reemp": "55397454AN",
+  "nota": ""
+ },
+ "55394051AF": {
+  "desc": "Burlete lateral de carrocería izquierdo",
+  "veh": "Jeep Grand Cherokee WK 2005-2010",
+  "usd": "",
+  "reemp": " 55399017AB",
+  "nota": "Discontinuado"
+ },
+ "55399016AB": {
+  "desc": "Burlete lateral de carrocería superior derecho",
+  "veh": "Jeep Grand Cherokee WK 2005-2008",
+  "usd": "",
+  "reemp": "",
+  "nota": "Discontinuado"
+ },
+ "55134571-Y70": {
+  "desc": "Burlete lateral de carrocería superior",
+  "veh": "Jeep Grand Cherokee ZJ 1993-1998",
+  "usd": "53",
+  "reemp": "",
+  "nota": "Discontinuado"
+ },
+ "55175356AC": {
+  "desc": "Canal de vidrio puerta trasera derecha",
+  "veh": "Jeep Cherokee XJ 1997-2001",
+  "usd": "108",
+  "reemp": "",
+  "nota": "Discontinuado"
+ },
+ "55399209AA": {
+  "desc": "Burlete interior de cintura puerta delantera",
+  "veh": "Jeep Grand Cherokee WK2 / Durango 2011+",
+  "usd": "22",
+  "reemp": "55399209AB",
+  "nota": ""
+ },
+ "520795013ITD": {
+  "desc": "No identificado (¿52079501?)",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Revisar código"
+ },
+ "82212019AB": {
+  "desc": "Barreros delanteros moldeados (par)",
+  "veh": "Jeep Grand Cherokee WK2 2011-2014",
+  "usd": "65",
+  "reemp": "82212019AE",
+  "nota": "Accesorio Mopar"
+ },
+ "52079580XJ": {
+  "desc": "Manguera depósito de refrigerante a bomba de agua",
+  "veh": "Jeep Cherokee XJ 1997-2001",
+  "usd": "",
+  "reemp": "",
+  "nota": ""
+ },
+ "55155137": {
+  "desc": "Faro antiniebla izquierdo",
+  "veh": "Jeep Grand Cherokee WJ 1999-2004",
+  "usd": "",
+  "reemp": "",
+  "nota": ""
+ },
+ "68197332AA": {
+  "desc": "Sensor de rango de transmisión (switch neutro)",
+  "veh": "Jeep Cherokee KL, Compass, Renegade 2014-2019 (caja 9 vel.)",
+  "usd": "170",
+  "reemp": "",
+  "nota": ""
+ },
+ "05145587AC": {
+  "desc": "Módulo/aforador de nivel de combustible secundario",
+  "veh": "Jeep Grand Cherokee WK2 / Durango 2011-2021",
+  "usd": "271",
+  "reemp": "5145587AD",
+  "nota": ""
+ },
+ "68080580AB": {
+  "desc": "Bobina de encendido",
+  "veh": "Jeep Cherokee KL 2.4L 2014-2018, Dodge Dart 2013-2016",
+  "usd": "81",
+  "reemp": "68242286AB",
+  "nota": ""
+ },
+ "68211126AF": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web"
+ },
+ "4864751": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web"
+ },
+ "83500646": {
+  "desc": "Tubo receptor/cargador de aceite de caja manual",
+  "veh": "Jeep Wrangler / Cherokee XJ (caja manual 5 vel.)",
+  "usd": "",
+  "reemp": "",
+  "nota": ""
+ },
+ "52028566AD": {
+  "desc": "Caño/manguera retorno enfriador de transmisión",
+  "veh": "Jeep Cherokee XJ 2000-2001 4.0L",
+  "usd": "88",
+  "reemp": "",
+  "nota": "Discontinuado"
+ },
+ "68138378AB": {
+  "desc": "Kit soporte de patente delantera",
+  "veh": "Jeep Cherokee KL 2014-2018",
+  "usd": "24",
+  "reemp": "",
+  "nota": ""
+ },
+ "55156794AA": {
+  "desc": "No identificado (pieza Jeep Grand Cherokee WJ)",
+  "veh": "Jeep Grand Cherokee WJ 1999-2004",
+  "usd": "33",
+  "reemp": "",
+  "nota": "Sin descripción"
+ },
+ "5003567AA": {
+  "desc": "Polea tensora / loca (A/C)",
+  "veh": "Jeep Cherokee XJ 1998-2001",
+  "usd": "",
+  "reemp": "",
+  "nota": "Discontinuado"
+ },
+ "0509360AD": {
+  "desc": "No identificado (código incompleto)",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Revisar código"
+ },
+ "55156845AA": {
+  "desc": "Tapa/separador de faro trasero izquierdo",
+  "veh": "Jeep Grand Cherokee WJ 2002-2004",
+  "usd": "7",
+  "reemp": "",
+  "nota": "Discontinuado"
+ },
+ "55155136": {
+  "desc": "Faro antiniebla derecho",
+  "veh": "Jeep Grand Cherokee WJ 2001-2003",
+  "usd": "",
+  "reemp": "",
+  "nota": ""
+ },
+ "05003734AA": {
+  "desc": "Sensor de temperatura de aire de admisión",
+  "veh": "Jeep Cherokee XJ 1999-2001, Liberty 2002-2004",
+  "usd": "",
+  "reemp": "",
+  "nota": "Discontinuado"
+ },
+ "4761871AC": {
+  "desc": "Sensor de posición de mariposa (TPS)",
+  "veh": "Jeep Wrangler / Cherokee 2.5L-4.0L",
+  "usd": "",
+  "reemp": "",
+  "nota": "Variante AC no confirmada"
+ },
+ "55116979AB": {
+  "desc": "Cenicero de consola",
+  "veh": "Jeep (Liberty, Grand Cherokee, Wrangler)",
+  "usd": "62",
+  "reemp": "",
+  "nota": ""
+ },
+ "68349872AB": {
+  "desc": "Bomba lavafaros derecha",
+  "veh": "Jeep Grand Cherokee 2017-2025",
+  "usd": "123",
+  "reemp": "",
+  "nota": ""
+ },
+ "68048846AA": {
+  "desc": "No identificado (¿68048466AA tuerca de eje?)",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Revisar código"
+ },
+ "04686870AA": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web"
+ },
+ "55079229AD": {
+  "desc": "Soporte de paragolpes delantero izquierdo",
+  "veh": "Jeep Grand Cherokee WK2 2011-2013",
+  "usd": "9",
+  "reemp": "",
+  "nota": ""
+ },
+ "68078296AA": {
+  "desc": "Moldura/spat de paragolpes delantero derecho",
+  "veh": "Jeep Grand Cherokee WK2 2011-2013",
+  "usd": "41",
+  "reemp": "68078286AB",
+  "nota": ""
+ },
+ "68143097AC": {
+  "desc": "Moldura/spat de paragolpes delantero izquierdo",
+  "veh": "Jeep Grand Cherokee WK2 2014-2022",
+  "usd": "61",
+  "reemp": "",
+  "nota": ""
+ },
+ "5175733AA": {
+  "desc": "Resonador de filtro de aire",
+  "veh": "Jeep Grand Cherokee WK 2007-2009 3.0 diésel",
+  "usd": "58",
+  "reemp": "",
+  "nota": "Discontinuado"
+ },
+ "68140678AB": {
+  "desc": "Sensor de posición de cigüeñal (CKP)",
+  "veh": "Motores HEMI 5.7/6.4: Ram, Grand Cherokee, Durango",
+  "usd": "",
+  "reemp": " 68477925AB",
+  "nota": ""
+ },
+ "5149064AB": {
+  "desc": "Bulbo/sensor de presión de aceite",
+  "veh": "Jeep Wrangler, Grand Cherokee, Liberty, Ram, Durango 2001-2017",
+  "usd": "42",
+  "reemp": "",
+  "nota": ""
+ },
+ "56044146AB": {
+  "desc": "Sensor ABS trasero",
+  "veh": "Jeep Grand Cherokee WK / Commander 2005-2010",
+  "usd": "80",
+  "reemp": "",
+  "nota": ""
+ },
+ "5117542AA": {
+  "desc": "Sensor de agua en combustible (filtro diésel)",
+  "veh": "Jeep Grand Cherokee 3.0 CRD 2007-2009, Sprinter",
+  "usd": "213",
+  "reemp": "",
+  "nota": "Discontinuado"
+ },
+ "83503064": {
+  "desc": "Rodamiento de semieje trasero",
+  "veh": "Jeep Wrangler / Cherokee / Grand Cherokee",
+  "usd": "154",
+  "reemp": "68499023AA",
+  "nota": ""
+ },
+ "04799061AB": {
+  "desc": "Sensor de velocidad de transmisión (entrada/salida)",
+  "veh": "Jeep / Dodge con caja 42RLE / 545RFE",
+  "usd": "41",
+  "reemp": "",
+  "nota": ""
+ },
+ "4746316": {
+  "desc": "Llave virgen (sin cortar)",
+  "veh": "Jeep Wrangler / Cherokee",
+  "usd": "",
+  "reemp": "",
+  "nota": ""
+ },
+ "56044591AA": {
+  "desc": "Sensor MAP (presión de aire)",
+  "veh": "PT Cruiser, Town & Country, Grand Caravan, Nitro, Liberty, Wrangler, Grand Cherokee 2005-2011",
+  "usd": "110",
+  "reemp": "5101120AB",
+  "nota": ""
+ },
+ "68056162AA": {
+  "desc": "Sensor de impacto (airbag)",
+  "veh": "Compass, Patriot, Liberty, Wrangler, Nitro, Caliber, Avenger, 200 2009-2018",
+  "usd": "89",
+  "reemp": "",
+  "nota": ""
+ },
+ "68141376AB": {
+  "desc": "Sensor/transductor de presión de A/C",
+  "veh": "Durango, Charger, Grand Caravan, Ram, Wrangler 2012-2019",
+  "usd": "58",
+  "reemp": "68308727AA",
+  "nota": ""
+ },
+ "53021536AC": {
+  "desc": "Carcasa de termostato (con termostato y junta)",
+  "veh": "Motores HEMI: Grand Cherokee, Commander, Ram, 300, Charger, Challenger",
+  "usd": "44",
+  "reemp": "",
+  "nota": ""
+ },
+ "68141323AA": {
+  "desc": "Cable USB",
+  "veh": "Jeep Grand Cherokee WK2 / Durango 2014-2022",
+  "usd": "31",
+  "reemp": "",
+  "nota": ""
+ },
+ "53009077": {
+  "desc": "Estator de distribuidor (encendido)",
+  "veh": "Jeep Wrangler YJ / Cherokee XJ / Grand Cherokee 1992-1996",
+  "usd": "",
+  "reemp": "",
+  "nota": ""
+ },
+ "5066938AA": {
+  "desc": "Polea loca / tensora",
+  "veh": "Jeep Liberty KJ 2002-2006 3.7L / 2.8 CRD",
+  "usd": "45",
+  "reemp": "68211444AA",
+  "nota": "Discontinuado"
+ },
+ "68252493AB": {
+  "desc": "Sensor de presión de neumáticos (TPMS)",
+  "veh": "Jeep Renegade 2015-2019",
+  "usd": "69",
+  "reemp": "68313387AC",
+  "nota": ""
+ },
+ "4602788AA": {
+  "desc": "Switch de espejos eléctricos",
+  "veh": "Grand Cherokee, Patriot, Compass, Caliber, 300, Charger, PT Cruiser 2007-2017",
+  "usd": "65",
+  "reemp": "",
+  "nota": ""
+ },
+ "05026444AA": {
+  "desc": "Antena de entrada pasiva (keyless)",
+  "veh": "Grand Cherokee, Commander, 300, Charger, Durango, Challenger 2008-2016",
+  "usd": "15",
+  "reemp": "",
+  "nota": ""
+ },
+ "5HX08T77AA": {
+  "desc": "No identificado (pieza interior con código de color)",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web"
+ },
+ "5HX085Z0AB": {
+  "desc": "No identificado (pieza interior con código de color)",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web"
+ },
+ "68089421AB": {
+  "desc": "Sensor de contrapresión de escape",
+  "veh": "Jeep Grand Cherokee 3.0 CRD 2007-2009, Sprinter",
+  "usd": "296",
+  "reemp": "68089421AC",
+  "nota": ""
+ },
+ "4773712AC": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web"
+ },
+ "1B64SIDUAA": {
+  "desc": "No identificado (pieza interior con código de color)",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web"
+ },
+ "53030001": {
+  "desc": "Regulador de presión de combustible",
+  "veh": "Jeep Cherokee XJ, Grand Cherokee, Wrangler, Dodge Dakota, Ram 1990-1998",
+  "usd": "136",
+  "reemp": "",
+  "nota": ""
+ },
+ "5080352AA": {
+  "desc": "Sensor de posición de cigüeñal (CKP)",
+  "veh": "PT Cruiser, Crossfire, Sprinter, Patriot, Caliber",
+  "usd": "197",
+  "reemp": "",
+  "nota": "Discontinuado"
+ },
+ "4602933AA": {
+  "desc": "Switch levantavidrios (simple)",
+  "veh": "Patriot, Compass, Commander, Aspen, Chrysler 200 2007-2017",
+  "usd": "23",
+  "reemp": "",
+  "nota": ""
+ },
+ "68191350AA": {
+  "desc": "Tapa de carcasa de filtro de aceite",
+  "veh": "Motor 3.6 Pentastar: Wrangler, Grand Cherokee, Durango, Ram, 300, Charger",
+  "usd": "22",
+  "reemp": "",
+  "nota": ""
+ },
+ "4778976": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web"
+ },
+ "5011983AA": {
+  "desc": "Pistón de caliper de freno",
+  "veh": "Jeep Grand Cherokee WJ 1999-2004",
+  "usd": "33",
+  "reemp": "",
+  "nota": "Discontinuado"
+ },
+ "53010574AB": {
+  "desc": "Botador/taqué hidráulico de válvula",
+  "veh": "Motor 4.7L V8: Grand Cherokee, Dakota, Durango 2001-2006",
+  "usd": "36",
+  "reemp": "",
+  "nota": ""
+ },
+ "4798878": {
+  "desc": "Juego de aros de pistón",
+  "veh": "Jeep 4.0L: Wrangler, Cherokee XJ, Grand Cherokee 1994-2006",
+  "usd": "",
+  "reemp": "",
+  "nota": "Discontinuado"
+ },
+ "52088736AJ": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web"
+ },
+ "53020675AE": {
+  "desc": "Junta de cárter de aceite",
+  "veh": "Motor 4.7L V8: Grand Cherokee, Dakota, Durango, Ram 2001-2013",
+  "usd": "104",
+  "reemp": "",
+  "nota": ""
+ },
+ "68069655AC": {
+  "desc": "Bieleta barra estabilizadora delantera izquierda",
+  "veh": "Jeep Grand Cherokee WK2 / Durango 2011-2015",
+  "usd": "61",
+  "reemp": "",
+  "nota": ""
+ },
+ "55156102AA": {
+  "desc": "Faro antiniebla trasero derecho",
+  "veh": "Jeep Grand Cherokee WK 2006-2010",
+  "usd": "155",
+  "reemp": "",
+  "nota": ""
+ },
+ "55025795": {
+  "desc": "Barra transversal portaequipaje (techo)",
+  "veh": "Jeep Cherokee XJ 1992",
+  "usd": "",
+  "reemp": "",
+  "nota": ""
+ },
+ "52079591": {
+  "desc": "Caño enfriador de aceite de transmisión",
+  "veh": "Jeep Grand Cherokee ZJ 1997 4.0/5.2",
+  "usd": "",
+  "reemp": "",
+  "nota": ""
+ },
+ "56027280": {
+  "desc": "Sensor de posición de cigüeñal (CKP)",
+  "veh": "Jeep Wrangler, Cherokee XJ, Grand Cherokee 1991-1996",
+  "usd": "115",
+  "reemp": "",
+  "nota": "Discontinuado"
+ },
+ "5074644AE": {
+  "desc": "Burlete puerta delantera derecha",
+  "veh": "Jeep Compass 2011-2015",
+  "usd": "86",
+  "reemp": "5074644AF",
+  "nota": ""
+ },
+ "1CL65BD5AF": {
+  "desc": "No identificado (pieza con código de color)",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web"
+ },
+ "68069671AC": {
+  "desc": "Amortiguador trasero",
+  "veh": "Jeep Grand Cherokee WK2 2011-2015",
+  "usd": "104",
+  "reemp": "68069671AE",
+  "nota": ""
+ },
+ "52088490": {
+  "desc": "Amortiguador delantero (suspensión estándar)",
+  "veh": "Jeep Grand Cherokee ZJ 1993-1998",
+  "usd": "",
+  "reemp": "",
+  "nota": ""
+ },
+ "68267297AA": {
+  "desc": "No identificado (¿68207297AA paragolpes Ram?)",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Revisar código"
+ },
+ "52109776AD": {
+  "desc": "Probable espiral/resorte de suspensión (no confirmado)",
+  "veh": "Dodge Nitro / Jeep Liberty 2007-2012",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos exactos"
+ },
+ "55256348": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web"
+ },
+ "56041219": {
+  "desc": "Sensor de oxígeno (después del catalizador)",
+  "veh": "Jeep Grand Cherokee ZJ 1998",
+  "usd": "",
+  "reemp": "",
+  "nota": ""
+ },
+ "56028994AB": {
+  "desc": "Sensor de oxígeno (antes del catalizador)",
+  "veh": "Grand Cherokee, Commander, Wrangler, Charger, 300, Durango, Dakota, Ram 2005-2006",
+  "usd": "84",
+  "reemp": "",
+  "nota": ""
+ },
+ "5UP40RXFAC": {
+  "desc": "Moldura de unión de techo derecha",
+  "veh": "Jeep Compass 2017-2023",
+  "usd": "17",
+  "reemp": "5UP40RXFAD",
+  "nota": ""
+ },
+ "56041213AG": {
+  "desc": "Sensor de oxígeno (después del catalizador)",
+  "veh": "Jeep Cherokee XJ 1999-2001, Wrangler, Durango, Dakota",
+  "usd": "145",
+  "reemp": "",
+  "nota": ""
+ },
+ "68078292AA": {
+  "desc": "Pico lavafaros derecho",
+  "veh": "Jeep Grand Cherokee WK2 2011-2013",
+  "usd": "217",
+  "reemp": "",
+  "nota": "Discontinuado"
+ },
+ "68256846AA": {
+  "desc": "Cable USB de consola",
+  "veh": "Ram 1500/2500/3500 2013-2024",
+  "usd": "31",
+  "reemp": "",
+  "nota": ""
+ },
+ "5101967AA": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web"
+ },
+ "56028138AF": {
+  "desc": "Bobina de encendido",
+  "veh": "Motores 3.7/4.7: Liberty, Commander, Grand Cherokee, Nitro, Durango, Dakota 2001-2008",
+  "usd": "86",
+  "reemp": "",
+  "nota": ""
+ },
+ "55223460": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web"
+ },
+ "RL037479AC": {
+  "desc": "Inyector de combustible (remanufacturado)",
+  "veh": "Motor 5.7 HEMI: Ram, Grand Cherokee, Durango, 300, Charger, Challenger 2013-2018",
+  "usd": "100",
+  "reemp": "5037479AE",
+  "nota": ""
+ },
+ "4891577AB": {
+  "desc": "Inyector de combustible",
+  "veh": "Motor 2.4L: Journey, Caliber, Avenger, Sebring, Compass, Patriot 2007-2010",
+  "usd": "65",
+  "reemp": "4891577AD",
+  "nota": ""
+ },
+ "68070741AA": {
+  "desc": "Bulbo/switch de presión de aceite",
+  "veh": "Motor 2.4L: Journey, Cherokee KL, Compass 2011-2020",
+  "usd": "58",
+  "reemp": "",
+  "nota": ""
+ },
+ "68193324AA": {
+  "desc": "Luz LED de manija de puerta",
+  "veh": "Dodge Journey 2011-2020",
+  "usd": "",
+  "reemp": "",
+  "nota": ""
+ },
+ "5BA70TT6": {
+  "desc": "No identificado (pieza con código de color)",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web"
+ },
+ "4726155AA": {
+  "desc": "Juego de tuercas de seguridad (antirrobo) de ruedas",
+  "veh": "Jeep Grand Cherokee, Ram 1500 2011-2024",
+  "usd": "82",
+  "reemp": "",
+  "nota": ""
+ },
+ "56054183AA": {
+  "desc": "Sensor de aceleración (airbag/estabilidad)",
+  "veh": "Dodge Journey 2011-2020, Town & Country",
+  "usd": "90",
+  "reemp": "",
+  "nota": ""
+ },
+ "5152029AB": {
+  "desc": "Sensor de nivel de líquido limpiaparabrisas",
+  "veh": "Ram, Durango, Grand Cherokee y otros 2006-2026",
+  "usd": "5",
+  "reemp": "",
+  "nota": ""
+ },
+ "56029473AC": {
+  "desc": "Switch de luz de freno (pedal)",
+  "veh": "Dodge Journey 2011-2020",
+  "usd": "19",
+  "reemp": "56029473AD",
+  "nota": ""
+ },
+ "93398876": {
+  "desc": "No identificado (no es código Mopar estándar)",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web"
+ },
+ "4671918AK": {
+  "desc": "Módulo de brújula/temperatura (consola de techo)",
+  "veh": "Dodge Charger 2011, Chrysler 300 2012",
+  "usd": "60",
+  "reemp": "68264745AA",
+  "nota": ""
+ },
+ "4882797": {
+  "desc": "Sensor de nivel de líquido limpiaparabrisas",
+  "veh": "Grand Cherokee, Liberty, Durango, Dakota, Sebring, 300M 1997-2004",
+  "usd": "23",
+  "reemp": "",
+  "nota": "Discontinuado"
+ },
+ "4671067AB": {
+  "desc": "Switch de alarma (seguridad)",
+  "veh": "Dodge Neon 2000-2005",
+  "usd": "",
+  "reemp": "",
+  "nota": ""
+ },
+ "68003937AB": {
+  "desc": "Escobilla limpiaparabrisas delantera",
+  "veh": "Jeep Liberty 2008-2012, Dodge Nitro 2007-2011",
+  "usd": "28",
+  "reemp": "",
+  "nota": ""
+ },
+ "55079223AG": {
+  "desc": "Soporte de paragolpes trasero izquierdo",
+  "veh": "Jeep Grand Cherokee WK2 2011-2022",
+  "usd": "15",
+  "reemp": "55079223AH",
+  "nota": ""
+ },
+ "MD619276": {
+  "desc": "Rotor de distribuidor",
+  "veh": "Motor 2.5L V6: Stratus, Cirrus, Sebring 1995-2000",
+  "usd": "15",
+  "reemp": "",
+  "nota": ""
+ },
+ "52107562AB": {
+  "desc": "Rodamiento piloto (caja manual)",
+  "veh": "Dodge Ram 2500/3500 Cummins 5.9/6.7, V10",
+  "usd": "25",
+  "reemp": "",
+  "nota": ""
+ },
+ "68002977AA": {
+  "desc": "Tubo de varilla medidora de aceite",
+  "veh": "Dodge Ram 2500/3500 5.9 Cummins",
+  "usd": "62",
+  "reemp": "",
+  "nota": "Discontinuado"
+ },
+ "55056493AB": {
+  "desc": "Depósito recuperador de refrigerante",
+  "veh": "Dodge Ram 2500/3500 2003-2009",
+  "usd": "60",
+  "reemp": "",
+  "nota": ""
+ },
+ "68056160AA": {
+  "desc": "Sensor de impacto lateral (airbag)",
+  "veh": "Ram 1500/2500, Compass, Patriot, Liberty, Nitro, Caliber, Avenger 2009-2017",
+  "usd": "160",
+  "reemp": "",
+  "nota": ""
+ },
+ "68085673AA": {
+  "desc": "Llave virgen con transmisor",
+  "veh": "Dodge Journey / Charger / Dart 2011-2013",
+  "usd": "40",
+  "reemp": "68200221AA",
+  "nota": ""
+ },
+ "68027026AA": {
+  "desc": "Retén delantero de cigüeñal",
+  "veh": "Dodge Ram 2500/3500 Cummins 5.9/6.7 1989-2018",
+  "usd": "56",
+  "reemp": "",
+  "nota": "Discontinuado"
+ },
+ "4470365": {
+  "desc": "Kit de retenes del eje pitman (caja de dirección)",
+  "veh": "Ram 1500/2500, Dakota, Wrangler, Cherokee, Grand Cherokee 1994-2003",
+  "usd": "",
+  "reemp": "",
+  "nota": "Discontinuado"
+ },
+ "3820197": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web"
+ },
+ "52028873AC": {
+  "desc": "Manguera de radiador",
+  "veh": "Dodge Ram 1500/2500/3500 1998-2005",
+  "usd": "54",
+  "reemp": "",
+  "nota": ""
+ },
+ "52107678AB": {
+  "desc": "Palanca de control manual de transmisión automática",
+  "veh": "Ram 1500/2500/3500, Dakota, Durango 2001-2009",
+  "usd": "28",
+  "reemp": "",
+  "nota": ""
+ },
+ "55077474AE": {
+  "desc": "Faro antiniebla derecho con soporte",
+  "veh": "Dodge Ram 1500/2500/3500 2002-2010",
+  "usd": "166",
+  "reemp": "",
+  "nota": ""
+ },
+ "4529017": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web"
+ },
+ "4531231": {
+  "desc": "Banda de reversa (transmisión automática)",
+  "veh": "Dodge Ram 1500/2500/3500 1994-2009",
+  "usd": "12",
+  "reemp": "",
+  "nota": "Discontinuado"
+ },
+ "1H5065Z5AA": {
+  "desc": "No identificado (pieza con código de color)",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web"
+ },
+ "52122426AC": {
+  "desc": "Sensor ABS delantero",
+  "veh": "Ram 2500/3500 2009-2013",
+  "usd": "",
+  "reemp": " 52122426AD",
+  "nota": ""
+ },
+ "1UJ97DX9AJ": {
+  "desc": "Panel de control central (A/C y radio)",
+  "veh": "Ram 1500/2500/3500 2017-2019",
+  "usd": "590",
+  "reemp": "1UJ97DX9AL",
+  "nota": ""
+ },
+ "60L0920105": {
+  "desc": "No identificado (no es código Mopar estándar)",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web"
+ },
+ "55372137AG": {
+  "desc": "Burlete puerta trasera",
+  "veh": "Ram 1500/2500/3500 2009-2018",
+  "usd": "168",
+  "reemp": "55372137AH",
+  "nota": ""
+ },
+ "55112357AE": {
+  "desc": "Burlete puerta delantera",
+  "veh": "Ram 1500/2500 2009-2018",
+  "usd": "151",
+  "reemp": "68563581AB",
+  "nota": ""
+ },
+ "5026035AC": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web"
+ },
+ "68248793AB": {
+  "desc": "Amplificador de audio",
+  "veh": "Ram 2500 2015",
+  "usd": "586",
+  "reemp": "68549072AA",
+  "nota": ""
+ },
+ "52010176AG": {
+  "desc": "Palanca de freno de mano (pedal)",
+  "veh": "Ram 1500/2500/3500 2002-2025",
+  "usd": "281",
+  "reemp": "",
+  "nota": ""
+ },
+ "1VF65BD1AC": {
+  "desc": "Luz de techo (dome)",
+  "veh": "Ram 1500/2500/3500 2013-2020",
+  "usd": "140",
+  "reemp": "",
+  "nota": ""
+ },
+ "68044805AA": {
+  "desc": "Motor levantavidrios puerta delantera izquierda",
+  "veh": "Ram 1500/2500 2009-2017",
+  "usd": "189",
+  "reemp": "68044805AB",
+  "nota": ""
+ },
+ "52122392AA": {
+  "desc": "Brazo pitman (dirección)",
+  "veh": "Ram 2500/3500 2009-2012",
+  "usd": "137",
+  "reemp": "",
+  "nota": ""
+ },
+ "82212138": {
+  "desc": "Kit cubre pedales (acero inoxidable)",
+  "veh": "Ram 1500/2500/3500 2009-2021",
+  "usd": "110",
+  "reemp": "82212138AB",
+  "nota": "Accesorio Mopar"
+ },
+ "52105551AC": {
+  "desc": "Palanca selectora caja de transferencia (con grommet)",
+  "veh": "Dodge Ram 1500/2500/3500 2002-2020",
+  "usd": "118",
+  "reemp": "52105551AB (anterior)",
+  "nota": ""
+ },
+ "4779980AC": {
+  "desc": "Sensor velocidad rueda trasera derecha (ABS)",
+  "veh": "Ram 2500/3500 2014-2019",
+  "usd": "75.54",
+  "reemp": "68457706AD",
+  "nota": ""
+ },
+ "68085219AA": {
+  "desc": "Tubo alimentación inyector combustible",
+  "veh": "Dodge Ram 2500/3500 2008 5.9L/6.7L Diesel",
+  "usd": "87.76",
+  "reemp": "",
+  "nota": ""
+ },
+ "4602533AF": {
+  "desc": "Botonera levantavidrios conductor (delantera izq.)",
+  "veh": "Chrysler Town&Country / Dodge Grand Caravan / Nitro / Jeep Liberty 2011",
+  "usd": "140.63",
+  "reemp": "68620449AA",
+  "nota": ""
+ },
+ "68222477": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web (falta sufijo, revisar código)"
+ },
+ "5086870AA": {
+  "desc": "Tubo de combustible a inyector (diésel)",
+  "veh": "Dodge Ram 2500/3500 2003-2009 5.9L Diesel",
+  "usd": "118.13",
+  "reemp": "",
+  "nota": ""
+ },
+ "68229897AA": {
+  "desc": "Motor de techo solar (sunroof)",
+  "veh": "Ram 1500/2500/3500 2009-2023",
+  "usd": "244.19",
+  "reemp": "",
+  "nota": ""
+ },
+ "56029319AC": {
+  "desc": "Sensor presión neumático (TPMS)",
+  "veh": "Dodge Dakota / Ram 1500/2500 2008-2010",
+  "usd": "67.68",
+  "reemp": "",
+  "nota": ""
+ },
+ "4269956AB": {
+  "desc": "Retén adaptador (salida caja automática)",
+  "veh": "Dodge Dakota / Ram / Jeep Cherokee-Grand Cherokee-Wrangler 2001-2012",
+  "usd": "23.79",
+  "reemp": "",
+  "nota": ""
+ },
+ "6508481AA": {
+  "desc": "Bulón hexagonal con arandela M16x2x169 (brazo de control)",
+  "veh": "Dodge Ram 1500 2006-2019 / Jeep",
+  "usd": "19.51",
+  "reemp": "6512912AA",
+  "nota": ""
+ },
+ "192995": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Código incompleto (¿68192995AA, portadiferencial Dart/Compass?)"
+ },
+ "68P28582AA": {
+  "desc": "Posible 68028582AA: bomba lavafaros (verificar)",
+  "veh": "Chrysler/Dodge 2007-2016",
+  "usd": "135",
+  "reemp": "",
+  "nota": "Revisar código: 68P suele ser manual/literatura"
+ },
+ "68340261AB": {
+  "desc": "Kit rodamiento interior piñón (diferencial trasero)",
+  "veh": "Ram 1500 2011-2026",
+  "usd": "94",
+  "reemp": "68340261AA (anterior)",
+  "nota": ""
+ }
+}
