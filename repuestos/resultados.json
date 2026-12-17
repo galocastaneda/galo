@@ -3008,5 +3008,82 @@
   "usd": "7.74",
   "reemp": "",
   "nota": ""
+ },
+ "4461014": {
+  "desc": "Rodamiento axial overdrive / eje principal",
+  "veh": "Dodge Dakota/Ram/Durango / Jeep Grand Cherokee 1990-2009",
+  "usd": "38.91",
+  "reemp": "",
+  "nota": ""
+ },
+ "51977003": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web"
+ },
+ "68065841AA": {
+  "desc": "Soporte de zócalo (izquierdo)",
+  "veh": "Dodge Charger 2011-2015",
+  "usd": "1.34",
+  "reemp": "",
+  "nota": ""
+ },
+ "5086853AA": {
+  "desc": "Retén trasero de cigüeñal / tapa (Cummins 5.9/6.7)",
+  "veh": "Ram 2500/3500/5500 2003-2024",
+  "usd": "24.87",
+  "reemp": "",
+  "nota": ""
+ },
+ "4720877": {
+  "desc": "Cojinete de biela",
+  "veh": "Jeep Cherokee 2.5 / Liberty 2.8 diésel 2000-2006",
+  "usd": "19.4",
+  "reemp": "68146570AA",
+  "nota": "Discontinuado"
+ },
+ "52028391": {
+  "desc": "Tubo de enfriador de aceite / tubo de llenado de caja",
+  "veh": "Jeep Grand Cherokee 1995-1997 4.0/5.2",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin precio"
+ },
+ "68198949AA": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web"
+ },
+ "5093746AA": {
+  "desc": "Pasador (caja automática 5 vel.)",
+  "veh": "Dodge Sprinter 2005-2006 / Chrysler Crossfire / Jeep Grand Cherokee 2009",
+  "usd": "4.25",
+  "reemp": "",
+  "nota": ""
+ },
+ "4637532": {
+  "desc": "Chaveta de sincronizador de 5ª (caja manual AX15)",
+  "veh": "Jeep Wrangler/Cherokee / Dodge Dakota/Ram Van 1992-1999",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin precio"
+ },
+ "5175592AD": {
+  "desc": "Posible: tubo de combustible 5175592AA (verificar)",
+  "veh": "Dodge Sprinter / Jeep Grand Cherokee 2007-2009",
+  "usd": "15.56",
+  "reemp": "5175592AA",
+  "nota": "No se encontró la revisión AD"
+ },
+ "5178448AD": {
+  "desc": "Deflector de rueda trasera (derecho)",
+  "veh": "Dodge Journey 2009-2020",
+  "usd": "7.46",
+  "reemp": "",
+  "nota": ""
  }
 }
