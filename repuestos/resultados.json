@@ -1503,5 +1503,1510 @@
   "usd": "94",
   "reemp": "68340261AA (anterior)",
   "nota": ""
+ },
+ "68002982AA": {
+  "desc": "Manguera alimentación aceite turbo",
+  "veh": "Ram 2500/3500/4500/5500 2006-2018 6.7L Diesel",
+  "usd": "150.75",
+  "reemp": "",
+  "nota": ""
+ },
+ "5086871AA": {
+  "desc": "Tubo de combustible a inyector N°1 (diésel)",
+  "veh": "Dodge Ram 2500/3500 2003-2009 5.9L Diesel",
+  "usd": "158.63",
+  "reemp": "",
+  "nota": ""
+ },
+ "5086861AA": {
+  "desc": "Retén de válvula (guía)",
+  "veh": "Dodge/Ram 2003-2024 5.9L/6.7L Cummins",
+  "usd": "7.16",
+  "reemp": "",
+  "nota": ""
+ },
+ "68044867AD": {
+  "desc": "Unidad de control / manija de apertura de puerta",
+  "veh": "Ram 1500/2500 2009-2024",
+  "usd": "109.07",
+  "reemp": "",
+  "nota": ""
+ },
+ "5072138AA": {
+  "desc": "Transductor presión A/C",
+  "veh": "Dodge Dakota/Durango/Ram / Jeep Liberty 2002-2009",
+  "usd": "200.25",
+  "reemp": "",
+  "nota": "Discontinuado"
+ },
+ "5149025AA": {
+  "desc": "Sensor temperatura ambiente",
+  "veh": "Chrysler/Dodge/Jeep (Grand Caravan, T&C 2008-2010, etc.)",
+  "usd": "24.81",
+  "reemp": "68518243AA",
+  "nota": ""
+ },
+ "68050010AA": {
+  "desc": "Sensor temperatura/presión barométrica (caja filtro aire)",
+  "veh": "Dodge Ram 2500/3500 2009 Diesel",
+  "usd": "149.63",
+  "reemp": "68430063AA",
+  "nota": ""
+ },
+ "5083366AA": {
+  "desc": "Bulbo/interruptor presión de aceite",
+  "veh": "Dodge Ram 1500/2500/3500 2002-2009",
+  "usd": "50.39",
+  "reemp": "68644730AA",
+  "nota": ""
+ },
+ "5018689AA": {
+  "desc": "Llave virgen (sin chip, cabeza Ram)",
+  "veh": "Dodge Dakota/Ram/Stratus/Caravan 2001-2023",
+  "usd": "19.05",
+  "reemp": "",
+  "nota": ""
+ },
+ "56046650AG": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web (parece control/llave tipo FOBIK, verificar)"
+ },
+ "5032220AB": {
+  "desc": "Sensor velocidad (diferencial trasero, ABS)",
+  "veh": "Ram 3500 2012 6.7L Diesel",
+  "usd": "",
+  "reemp": "5032220AD",
+  "nota": "Sin precio"
+ },
+ "56020060AB": {
+  "desc": "Perilla y eje de llave de luces",
+  "veh": "Dodge Ram 1500/2500/3500 / Dakota 1998",
+  "usd": "",
+  "reemp": "",
+  "nota": ""
+ },
+ "68089689AB": {
+  "desc": "Rodamiento engranaje de entrada caja de transferencia",
+  "veh": "Ram 1500/2500/3500 2012-2022",
+  "usd": "55.6",
+  "reemp": "",
+  "nota": ""
+ },
+ "68158773AC": {
+  "desc": "Cable USB consola (597 mm)",
+  "veh": "Ram 1500/2500/3500 2013-2020",
+  "usd": "30.46",
+  "reemp": "",
+  "nota": ""
+ },
+ "55056561AB": {
+  "desc": "Abrazadera manguera intercooler",
+  "veh": "Dodge Ram 2500/3500 2004-2009 Diesel",
+  "usd": "17.23",
+  "reemp": "",
+  "nota": ""
+ },
+ "68048402AB": {
+  "desc": "Kit cruceta (junta universal) cardán",
+  "veh": "Dodge Ram 1500/4500/5500 / Viper 2001-2024",
+  "usd": "119.25",
+  "reemp": "",
+  "nota": ""
+ },
+ "5066699AB": {
+  "desc": "Kit pistón y sello de caliper",
+  "veh": "Ram 1500 / Durango / Neon 2001-2024",
+  "usd": "58.95",
+  "reemp": "",
+  "nota": ""
+ },
+ "5011455AA": {
+  "desc": "Platillo retén resorte de válvula",
+  "veh": "Dodge/Ram 5.9L y 6.7L Cummins 2001-2026",
+  "usd": "7.95",
+  "reemp": "",
+  "nota": ""
+ },
+ "82207056AB": {
+  "desc": "Kit protector de umbral de puerta (acero inox., logo Dodge)",
+  "veh": "Dodge Ram 1500/2500/3500 2002-2009",
+  "usd": "",
+  "reemp": "Accesorio, sin precio",
+  "nota": ""
+ },
+ "5104874AA": {
+  "desc": "Enfriador de aceite de motor",
+  "veh": "Dodge Ram 2500/3500 2003-2008 5.9L Diesel",
+  "usd": "902",
+  "reemp": "",
+  "nota": ""
+ },
+ "5189954AA": {
+  "desc": "Juego de juntas superior de motor",
+  "veh": "Dodge Caliber/Avenger / Chrysler Sebring-200 / Jeep Compass 2008-2012 (1.8/2.0/2.4)",
+  "usd": "179",
+  "reemp": "5189954AB",
+  "nota": ""
+ },
+ "MR561678": {
+  "desc": "Junta múltiple de admisión",
+  "veh": "Dodge Stratus Coupé / Chrysler Sebring 2001-2005 (2.4/3.0)",
+  "usd": "12.31",
+  "reemp": "",
+  "nota": ""
+ },
+ "4105745": {
+  "desc": "Junta múltiple admisión/escape",
+  "veh": "Chrysler/Dodge 1984-1995 (2.2/2.5)",
+  "usd": "16.18",
+  "reemp": "",
+  "nota": "Discontinuado"
+ },
+ "5083142AA": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web"
+ },
+ "4666068AC": {
+  "desc": "Junta bomba de agua",
+  "veh": "Jeep Wrangler 2007-2011 3.8L V6",
+  "usd": "11.86",
+  "reemp": "",
+  "nota": ""
+ },
+ "4471565": {
+  "desc": "Junta retén pistón overdrive (caja automática)",
+  "veh": "Dodge Dakota/Durango/Ram / Jeep Grand Cherokee",
+  "usd": "5.24",
+  "reemp": "",
+  "nota": "Discontinuado"
+ },
+ "4892311AA": {
+  "desc": "Junta bomba de agua",
+  "veh": "Dodge Journey 2.4 / Magnum / Ram ProMaster / Jeep Renegade",
+  "usd": "19",
+  "reemp": "",
+  "nota": ""
+ },
+ "4854038": {
+  "desc": "Junta múltiple admisión/escape",
+  "veh": "Jeep Cherokee/Grand Cherokee/Wrangler 1999-2006 4.0L",
+  "usd": "33.61",
+  "reemp": "",
+  "nota": ""
+ },
+ "53020878": {
+  "desc": "Junta tapa de válvulas derecha (4.7L V8)",
+  "veh": "Dodge Dakota/Durango/Ram 1500 / Jeep Grand Cherokee 2000-2003",
+  "usd": "4.7",
+  "reemp": "",
+  "nota": ""
+ },
+ "5015016AA": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web (¿5015160AA bomba de freno Neon?)"
+ },
+ "4621904": {
+  "desc": "Junta múltiple admisión superior/inferior",
+  "veh": "Dodge Grand Caravan / Chrysler T&C / Cirrus 1996-2000",
+  "usd": "14.51",
+  "reemp": "",
+  "nota": ""
+ },
+ "4667421": {
+  "desc": "Junta tapa de válvulas",
+  "veh": "Chrysler/Dodge Neon/Stratus/Sebring 1995-2005 (2.0/2.4)",
+  "usd": "20.32",
+  "reemp": "",
+  "nota": ""
+ },
+ "53009549AB": {
+  "desc": "Junta tapa de cilindros (culata)",
+  "veh": "Jeep Wrangler/Cherokee / Dodge Dakota 2.5L 1987-2002",
+  "usd": "",
+  "reemp": "53009549 (anterior)",
+  "nota": "Sin precio"
+ },
+ "5096212AA": {
+  "desc": "Juego junta de tapa de cilindros (culata)",
+  "veh": "Dodge Neon 2001-2005 2.0L",
+  "usd": "91.63",
+  "reemp": "",
+  "nota": "Discontinuado"
+ },
+ "53010419": {
+  "desc": "Junta bomba de agua",
+  "veh": "Jeep Cherokee/Grand Cherokee/Wrangler / Dodge Dakota 1999-2001",
+  "usd": "",
+  "reemp": "Sin precio",
+  "nota": ""
+ },
+ "53006617": {
+  "desc": "Junta (pan) múltiple de admisión",
+  "veh": "Dodge Ram/Durango 1996-2002 / Jeep Grand Cherokee (3.9/5.2/5.9)",
+  "usd": "3.5",
+  "reemp": "",
+  "nota": ""
+ },
+ "68003890AD": {
+  "desc": "Juego juntas superior de motor 2.7L V6",
+  "veh": "Chrysler Sebring/300 / Dodge Avenger/Charger/Magnum 2007-2010",
+  "usd": "345.16",
+  "reemp": "",
+  "nota": ""
+ },
+ "4301985": {
+  "desc": "Brida/junta escape (múltiple a caño)",
+  "veh": "Chrysler/Dodge 1990-1996 (Neon, Stratus, Cirrus, Shadow)",
+  "usd": "",
+  "reemp": "Sin precio",
+  "nota": ""
+ },
+ "4343882": {
+  "desc": "Junta tapa de válvulas (tapa de cilindros)",
+  "veh": "Chrysler/Dodge 1985-1995 (2.2/2.5/3.0/3.3, Caravan, Shadow, Dakota)",
+  "usd": "",
+  "reemp": "Sin precio",
+  "nota": ""
+ },
+ "MD199282": {
+  "desc": "Junta plenum de admisión",
+  "veh": "Chrysler Cirrus/Sebring / Dodge Avenger/Stratus 1995-2005 2.5L V6",
+  "usd": "53.3",
+  "reemp": "",
+  "nota": "Discontinuado"
+ },
+ "68078604AA": {
+  "desc": "Junta tapa de distribución (cadena)",
+  "veh": "Chrysler/Dodge/Jeep/Ram 2011-2021 3.6L V6",
+  "usd": "22.58",
+  "reemp": "68228480AA",
+  "nota": ""
+ },
+ "46E7078AB": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Revisar código (¿4627978AB aislante espuma Ram?)"
+ },
+ "5086864AA": {
+  "desc": "Junta del turbo",
+  "veh": "Dodge Ram 2500/3500 2004-2008 5.9L Cummins",
+  "usd": "24.52",
+  "reemp": "",
+  "nota": ""
+ },
+ "4781072AB": {
+  "desc": "Retén de válvula (guía)",
+  "veh": "Chrysler/Dodge/Jeep 2001-2011 3.3/3.8L V6",
+  "usd": "5.83",
+  "reemp": "",
+  "nota": ""
+ },
+ "5012357AA": {
+  "desc": "Depósito lavaparabrisas",
+  "veh": "Dodge Stratus / Chrysler Cirrus 1999-2000",
+  "usd": "",
+  "reemp": "Sin precio",
+  "nota": ""
+ },
+ "4592160": {
+  "desc": "Manguera inferior radiador (salida)",
+  "veh": "Chrysler Cirrus/Sebring / Dodge Stratus 1998-2000",
+  "usd": "23.25",
+  "reemp": "",
+  "nota": ""
+ },
+ "4592158": {
+  "desc": "Manguera superior radiador (entrada)",
+  "veh": "Dodge Stratus 1998-1999 2.5L V6",
+  "usd": "29.19",
+  "reemp": "",
+  "nota": ""
+ },
+ "4663985": {
+  "desc": "Botador hidráulico (lash adjuster)",
+  "veh": "Chrysler 300/Sebring / Dodge Charger/Journey/Avenger 2001-2010 2.7L V6",
+  "usd": "27.59",
+  "reemp": "",
+  "nota": ""
+ },
+ "4663904": {
+  "desc": "Retén de válvula (guía)",
+  "veh": "Chrysler/Dodge 2.7L V6 y 2.4L (300, Sebring, Charger, Magnum, PT Cruiser) 2001-2010",
+  "usd": "9",
+  "reemp": "",
+  "nota": ""
+ },
+ "68052035AA": {
+  "desc": "Árbol de levas izquierdo 3.7L V6",
+  "veh": "Jeep Liberty 2002-2003 3.7L",
+  "usd": "",
+  "reemp": "Sin precio",
+  "nota": ""
+ },
+ "52102487AA": {
+  "desc": "Manguera boca de carga de combustible",
+  "veh": "Dodge Dakota 1999-2006",
+  "usd": "152.99",
+  "reemp": "",
+  "nota": ""
+ },
+ "52013468AB-AC": {
+  "desc": "Extremo de dirección (terminal exterior)",
+  "veh": "Chrysler 300 / Dodge Charger/Magnum/Challenger/Dakota 2005-2008",
+  "usd": "  ",
+  "reemp": "52013468AD",
+  "nota": "Discontinuado, sin precio"
+ },
+ "5013760AB": {
+  "desc": "Rótula inferior (kit) brazo de control",
+  "veh": "Dodge Durango/Dakota 1999",
+  "usd": "84.89",
+  "reemp": "",
+  "nota": ""
+ },
+ "4778464AB": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web"
+ },
+ "2808394": {
+  "desc": "Rótula superior (kit) brazo de control",
+  "veh": "Dodge D150-D350 / Dakota / Ram Van / Ramcharger 1984-2003",
+  "usd": "",
+  "reemp": "Sin precio (falta de stock)",
+  "nota": ""
+ },
+ "55075799": {
+  "desc": "Levantavidrios manual delantero izquierdo",
+  "veh": "Dodge Dakota 1997-2004",
+  "usd": "75.74",
+  "reemp": "",
+  "nota": "Discontinuado"
+ },
+ "55076921AD": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Revisar código (¿55077621AD espejo exterior izq. Dakota?)"
+ },
+ "5278027AC": {
+  "desc": "Depósito recuperador de refrigerante",
+  "veh": "Dodge Neon 2002-2005 2.0/2.4",
+  "usd": "",
+  "reemp": "Discontinuado, sin precio",
+  "nota": ""
+ },
+ "4783400": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web"
+ },
+ "5011615AA": {
+  "desc": "Base emblema alado de parrilla (medallón)",
+  "veh": "Chrysler LHS/Concorde/300/Town&Country 1999-2007",
+  "usd": "61.85",
+  "reemp": "",
+  "nota": "Discontinuado"
+ },
+ "4856319AE": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web"
+ },
+ "4656328AB": {
+  "desc": "Tazas de rueda 15\" (juego x4)",
+  "veh": "Dodge Neon 1997-2005",
+  "usd": "18.65",
+  "reemp": "",
+  "nota": ""
+ },
+ "4656359AA": {
+  "desc": "Brazo lateral trasero izquierdo (suspensión)",
+  "veh": "Dodge Neon 2001-2005",
+  "usd": "138",
+  "reemp": "",
+  "nota": " "
+ },
+ "4777520AC": {
+  "desc": "Tapa interior de correa de distribución",
+  "veh": "Dodge Neon 2000-2005 2.0L / Stratus / Cirrus",
+  "usd": "45.92",
+  "reemp": "",
+  "nota": ""
+ },
+ "4655367AB": {
+  "desc": "Tapa de combustible (puerta de carga)",
+  "veh": "Dodge Neon 1998-1999",
+  "usd": "",
+  "reemp": "Sin precio",
+  "nota": ""
+ },
+ "4888942AA": {
+  "desc": "Tapa de combustible (puerta de carga)",
+  "veh": "Dodge Neon 2000-2005",
+  "usd": "",
+  "reemp": "Discontinuado, sin precio",
+  "nota": ""
+ },
+ "4762494": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web"
+ },
+ "278800AD": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web (revisar código)"
+ },
+ "4546696": {
+  "desc": "Manguera salida radiador",
+  "veh": "Dodge Neon 1995-1999 2.0L / 2003-2004 SRT-4",
+  "usd": "15.44",
+  "reemp": "",
+  "nota": "Discontinuado"
+ },
+ "4668442AA": {
+  "desc": "Rulemán rueda delantera",
+  "veh": "Dodge Neon 1995-2005 / Chrysler PT Cruiser 2001-2010",
+  "usd": "62.89",
+  "reemp": "",
+  "nota": "Discontinuado"
+ },
+ "5288615": {
+  "desc": "Luz repetidora lateral (giro)",
+  "veh": "Dodge Neon 1997 (probable)",
+  "usd": "",
+  "reemp": "Sin precio",
+  "nota": ""
+ },
+ "4874432AC": {
+  "desc": "Cuerpo de mariposa (throttle body)",
+  "veh": "Dodge Stratus / Chrysler Cirrus 2000 (2.0/2.4/2.5)",
+  "usd": "",
+  "reemp": "4874432AB (anterior)",
+  "nota": "Sin precio"
+ },
+ "4686188": {
+  "desc": "Sensor posición cigüeñal (3.0/3.3/3.8)",
+  "veh": "Dodge Caravan / Chrysler Town&Country 1996",
+  "usd": "",
+  "reemp": "Discontinuado, sin precio",
+  "nota": ""
+ },
+ "4874430AB": {
+  "desc": "Kit sensor posición mariposa (TPS)",
+  "veh": "Dodge Neon 2001-2005 2.0L / Stratus / Cirrus",
+  "usd": "121.67",
+  "reemp": "",
+  "nota": ""
+ },
+ "5096057AA": {
+  "desc": "Sensor de árbol de levas (kit)",
+  "veh": "Dodge Neon 2001-2005 2.0L",
+  "usd": "90.36",
+  "reemp": "",
+  "nota": "Discontinuado"
+ },
+ "5263945AB": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web"
+ },
+ "4626188": {
+  "desc": "Brazo de control lateral (no regulable)",
+  "veh": "Dodge Neon 1995-1999",
+  "usd": "  ",
+  "reemp": "",
+  "nota": "Discontinuado, sin precio"
+ },
+ "5288923AC": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web"
+ },
+ "5278201AH": {
+  "desc": "Manguera superior radiador (entrada)",
+  "veh": "Chrysler PT Cruiser 2001-2007 2.4L",
+  "usd": "33.14",
+  "reemp": "",
+  "nota": ""
+ },
+ "5269873AB": {
+  "desc": "Sensor posición cigüeñal",
+  "veh": "PT Cruiser / Neon / Caravan / Sebring / Jeep Liberty-Wrangler 2003-2005",
+  "usd": "57.99",
+  "reemp": "5269873AC",
+  "nota": ""
+ },
+ "OXW43XXXAA": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Código con XXX (color genérico) — revisar etiqueta"
+ },
+ "1AW57BD5AA": {
+  "desc": "Tapa embellecedora soporte asiento izquierdo",
+  "veh": "Chrysler PT Cruiser 2006-2009",
+  "usd": "40.7",
+  "reemp": "1AW57DK5AA",
+  "nota": "Discontinuado"
+ },
+ "1FN601D5AA": {
+  "desc": "Manija reclinación asiento",
+  "veh": "Chrysler PT Cruiser 2008-2010",
+  "usd": "",
+  "reemp": "Sin precio",
+  "nota": ""
+ },
+ "5278203AB": {
+  "desc": "Conector salida refrigerante del motor (adaptador)",
+  "veh": "Chrysler PT Cruiser 2001-2010 2.0/2.4",
+  "usd": "26.22",
+  "reemp": "",
+  "nota": ""
+ },
+ "5303502AD": {
+  "desc": "Faro antiniebla trasero",
+  "veh": "Chrysler PT Cruiser 2006-2010",
+  "usd": "51.35",
+  "reemp": "",
+  "nota": "Discontinuado"
+ },
+ "5272226": {
+  "desc": "Soporte superior de amortiguador (cazoleta)",
+  "veh": "Dodge Neon 2002-2005 / Chrysler PT Cruiser 2002-2007",
+  "usd": "79.35",
+  "reemp": "",
+  "nota": "Discontinuado"
+ },
+ "4656448AC": {
+  "desc": "Mangueta trasera (spindle)",
+  "veh": "Chrysler PT Cruiser 2003-2010 2.4L",
+  "usd": "106.27",
+  "reemp": "",
+  "nota": "Discontinuado"
+ },
+ "5013476AA": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web"
+ },
+ "5085651AB": {
+  "desc": "Disco de freno trasero",
+  "veh": "Chrysler PT Cruiser 2008 2.4L",
+  "usd": "75.58",
+  "reemp": "5085651AD",
+  "nota": ""
+ },
+ "55075323": {
+  "desc": "Cerradura (traba) de capot",
+  "veh": "Jeep Grand Cherokee / Grand Wagoneer 1993-1998",
+  "usd": "",
+  "reemp": "55075323AB",
+  "nota": "Sin precio"
+ },
+ "4713437": {
+  "desc": "Kit contraplaca (striker) cerradura portón trasero",
+  "veh": "Jeep Cherokee XJ 1991-1996",
+  "usd": "21.19",
+  "reemp": "",
+  "nota": "Discontinuado"
+ },
+ "4589234AA": {
+  "desc": "Contraplaca (striker) cerradura portón trasero",
+  "veh": "Jeep Cherokee/Compass/Grand Cherokee/Liberty/Patriot / Dodge Journey/Nitro / Chrysler Pacifica",
+  "usd": "20",
+  "reemp": "",
+  "nota": ""
+ },
+ "68200962AA": {
+  "desc": "Bisagra superior puerta izquierda",
+  "veh": "Jeep Renegade 2015-2018 / Fiat 500L 2014-2017",
+  "usd": "53",
+  "reemp": "",
+  "nota": ""
+ },
+ "68084692AA": {
+  "desc": "Soporte goma colgante de escape",
+  "veh": "Jeep Grand Cherokee / Dodge Durango 2011-2021 3.6L",
+  "usd": "19.08",
+  "reemp": "68084692AB",
+  "nota": ""
+ },
+ "55369163": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web"
+ },
+ "52088515": {
+  "desc": "Tuerca antirrobo rueda de auxilio (con llave)",
+  "veh": "Jeep Liberty 2003-2007 / Wrangler 2003",
+  "usd": "41.47",
+  "reemp": "",
+  "nota": ""
+ },
+ "68049119AA": {
+  "desc": "Espárrago de rueda (bulón de rueda delantero)",
+  "veh": "Dodge Ram 2500/3500 2009-2025",
+  "usd": "10.58",
+  "reemp": "",
+  "nota": ""
+ },
+ "5003532AA": {
+  "desc": "Bulón placa adaptadora motor 2.8 CRD",
+  "veh": "Jeep Liberty 2002-2005 2.8L Diesel",
+  "usd": "",
+  "reemp": "Sin precio",
+  "nota": ""
+ },
+ "68003287AA": {
+  "desc": "Espárrago de rueda",
+  "veh": "Jeep Wrangler 2007-2018",
+  "usd": "6.44",
+  "reemp": "",
+  "nota": ""
+ },
+ "K05012786AA": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web (los códigos K suelen ser kits)"
+ },
+ "6500526": {
+  "desc": "Tuerca de rueda estándar",
+  "veh": "Chrysler/Dodge 1984-2006 (Caravan, Stratus, Sebring, Cirrus)",
+  "usd": "19.35",
+  "reemp": "",
+  "nota": "Discontinuado"
+ },
+ "6503369": {
+  "desc": "Tornillo autorroscante cabeza redonda M4x0.7x14",
+  "veh": "Chrysler/Dodge/Jeep varios 2007-2014",
+  "usd": "2.27",
+  "reemp": "",
+  "nota": ""
+ },
+ "6507844AA": {
+  "desc": "Bulón rótula (pistón portón trasero)",
+  "veh": "Chrysler Aspen/Pacifica / Dodge Durango/Nitro / Jeep 2004-2009",
+  "usd": "3.79",
+  "reemp": "6509297AA",
+  "nota": ""
+ },
+ "5161294AA": {
+  "desc": "Juego cojinete de biela (estándar)",
+  "veh": "Chrysler/Dodge 3.3/3.8L V6 / Jeep Wrangler 2001-2011",
+  "usd": "13.11",
+  "reemp": "",
+  "nota": ""
+ },
+ "4338893": {
+  "desc": "Retén salida (eje delantero caja de transferencia)",
+  "veh": "Jeep Cherokee/Grand Cherokee/Wrangler / Dodge Dakota/Ram",
+  "usd": "37.07",
+  "reemp": "",
+  "nota": ""
+ },
+ "52114327": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web"
+ },
+ "53021894AA": {
+  "desc": "Botador hidráulico (lash adjuster)",
+  "veh": "Dodge Dakota/Durango/Ram 1500 / Jeep Liberty/Grand Cherokee/Commander 2005-2013 3.7/4.7",
+  "usd": "43.4",
+  "reemp": "",
+  "nota": ""
+ },
+ "4798125": {
+  "desc": "Retén de eje de salida (caja/transferencia)",
+  "veh": "Jeep Cherokee/Grand Cherokee/Wrangler / Dodge Dakota/Ram 2001-2025",
+  "usd": "31.11",
+  "reemp": "",
+  "nota": ""
+ },
+ "1117": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Código incompleto"
+ },
+ "1119": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Código incompleto"
+ },
+ "0269974048": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web (parece numeración Bosch, no Mopar)"
+ },
+ "4446724": {
+  "desc": "Rodamiento axial overdrive (caja automática)",
+  "veh": "Dodge Dakota/Durango/Ram / Jeep Grand Cherokee 1988-2009",
+  "usd": "49.37",
+  "reemp": "",
+  "nota": ""
+ },
+ "4695727AB": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web"
+ },
+ "4741109AB": {
+  "desc": "Soporte goma inferior de radiador",
+  "veh": "Chrysler PT Cruiser 2003-2009",
+  "usd": "16.02",
+  "reemp": "",
+  "nota": "Discontinuado"
+ },
+ "6507666AA": {
+  "desc": "Tornillo mariposa sujeción del gato",
+  "veh": "Dodge Ram 1500 / Durango / Chrysler Aspen 2002-2017",
+  "usd": "7.4",
+  "reemp": "",
+  "nota": ""
+ },
+ "5073886AA": {
+  "desc": "Junta carcasa convertidor (caja automática 5 vel.)",
+  "veh": "Dodge Sprinter 2005-2009 / Chrysler Crossfire",
+  "usd": "",
+  "reemp": "Sin precio",
+  "nota": ""
+ },
+ "4343903": {
+  "desc": "Tapón trasero árbol de levas",
+  "veh": "Chrysler/Dodge 2.2/2.5L 1986-1995",
+  "usd": "",
+  "reemp": "Discontinuado, sin precio",
+  "nota": ""
+ },
+ "5096861AB": {
+  "desc": "Tapón de expansión (caja manual 6 vel.)",
+  "veh": "Jeep Wrangler/Liberty / Dodge Nitro / Crossfire 2004-2018",
+  "usd": "22.48",
+  "reemp": "",
+  "nota": ""
+ },
+ "83503180": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web"
+ },
+ "52111953AC": {
+  "desc": "Retén de piñón diferencial delantero",
+  "veh": "Jeep Grand Cherokee 2005-2010 / Commander 2006-2010",
+  "usd": "37.75",
+  "reemp": "",
+  "nota": ""
+ },
+ "4338894": {
+  "desc": "Anillo seguro (snap ring) rodamiento caja de transferencia",
+  "veh": "Dodge Dakota/Durango/Ram / Jeep Cherokee/Liberty/Wrangler 1987-2010",
+  "usd": "4.45",
+  "reemp": "",
+  "nota": ""
+ },
+ "3507575": {
+  "desc": "Separador (spacer) rodamiento piñón diferencial",
+  "veh": "Dodge Dakota/Durango/Nitro / Jeep Grand Cherokee / Chrysler Aspen 1984-2012",
+  "usd": "10.49",
+  "reemp": "",
+  "nota": ""
+ },
+ "4741118": {
+  "desc": "Retén eje de salida (caja manual 5 vel. HD)",
+  "veh": "Dodge/Jeep 2001-2004",
+  "usd": "33.81",
+  "reemp": "",
+  "nota": "Discontinuado"
+ },
+ "4798117": {
+  "desc": "Retén eje de salida (caja/eje)",
+  "veh": "Jeep Cherokee/Grand Cherokee/Wrangler 1994-2006",
+  "usd": "32.74",
+  "reemp": "",
+  "nota": ""
+ },
+ "53022323AB": {
+  "desc": "Posible conector filtro de aceite 6.4L (verificar)",
+  "veh": "Dodge Challenger/Charger 6.4L (según 53022323AA)",
+  "usd": "56.39",
+  "reemp": "",
+  "nota": "Revisar código: solo se encontró la versión AA"
+ },
+ "68078295AB": {
+  "desc": "Placa de retención lavafaros",
+  "veh": "Jeep Grand Cherokee 2011-2013",
+  "usd": "24.06",
+  "reemp": "",
+  "nota": "Discontinuado"
+ },
+ "CBRAN283AA": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web"
+ },
+ "4565022": {
+  "desc": "Lámpara y switch de guantera",
+  "veh": "Chrysler 300/PT Cruiser/T&C / Dodge Dakota/Ram / Jeep 2001-2023",
+  "usd": "23.12",
+  "reemp": "",
+  "nota": ""
+ },
+ "CBX7P252AA": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web (prefijo CBX suele ser airbag)"
+ },
+ "5288895AC": {
+  "desc": "Luz repetidora lateral (giro)",
+  "veh": "Chrysler PT Cruiser 2001-2009 / 300M 2001-2004 / Jeep Liberty",
+  "usd": "22.6",
+  "reemp": "",
+  "nota": ""
+ },
+ "52028186AC": {
+  "desc": "Termostato 195°F",
+  "veh": "Jeep Cherokee/Grand Cherokee/Wrangler 4.0L / Liberty / Dodge Dakota 2001-2006",
+  "usd": "31",
+  "reemp": "52028186AB (anterior)",
+  "nota": ""
+ },
+ "1KV12XDVAA": {
+  "desc": "Soporte switch de encendido (tablero)",
+  "veh": "Dodge Journey 2009-2010",
+  "usd": "",
+  "reemp": "Sin precio",
+  "nota": ""
+ },
+ "5DA03LXZ": {
+  "desc": "Moldura guardabarros izquierdo (negro/cromo)",
+  "veh": "Jeep Cherokee 1992-1994",
+  "usd": "",
+  "reemp": "Sin precio",
+  "nota": ""
+ },
+ "6505903AA": {
+  "desc": "Tornillo autorroscante con arandela",
+  "veh": "Chrysler/Dodge/Ram varios 2001-2026",
+  "usd": "9.55",
+  "reemp": "",
+  "nota": ""
+ },
+ "6508496AA": {
+  "desc": "Tornillo hexagonal con arandela M8x1.25x40",
+  "veh": "Chrysler/Dodge/Jeep/Ram 2008-2026",
+  "usd": "3.3",
+  "reemp": "",
+  "nota": ""
+ },
+ "4423639AB": {
+  "desc": "Perno guía de caliper",
+  "veh": "Dodge Ram 1500/2500/3500 / Durango 2001-2008",
+  "usd": "8.87",
+  "reemp": "",
+  "nota": ""
+ },
+ "4667232": {
+  "desc": "Junta pozo de bujía",
+  "veh": "Dodge Neon 1995-1999 / Chrysler Sebring 2.0L",
+  "usd": "  ",
+  "reemp": "",
+  "nota": "Sin precio"
+ },
+ "6506429AA": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web"
+ },
+ "55054621AB": {
+  "desc": "Tornillo y tuerca regulación de faro",
+  "veh": "Jeep Cherokee 2001",
+  "usd": "8.1",
+  "reemp": "",
+  "nota": "Precio de lista"
+ },
+ "6100815": {
+  "desc": "Tuerca estampada M6 (clip)",
+  "veh": "Chrysler/Dodge/Jeep varios",
+  "usd": "1.28",
+  "reemp": "",
+  "nota": ""
+ },
+ "6506161AA": {
+  "desc": "Tornillo autorroscante hexagonal con arandela M4.2x20",
+  "veh": "Dodge Charger/Challenger / Jeep Grand Cherokee / Chrysler 300",
+  "usd": "5.37",
+  "reemp": "",
+  "nota": ""
+ },
+ "56022638AA": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web (¿módulo de motor Ram 2002?)"
+ },
+ "4762127": {
+  "desc": "Resorte retorno zapata freno de mano",
+  "veh": "Jeep Grand Cherokee 1994-1998",
+  "usd": "",
+  "reemp": "Discontinuado, sin precio",
+  "nota": ""
+ },
+ "6104257AA": {
+  "desc": "Bulón brida caliper delantero M14x1.5x40 (un solo uso)",
+  "veh": "Jeep Grand Cherokee/Liberty/Wrangler / Dodge Durango/Nitro/Grand Caravan 2007-2026",
+  "usd": "14.51",
+  "reemp": "",
+  "nota": ""
+ },
+ "68049161AB": {
+  "desc": "Kit pernos caliper trasero",
+  "veh": "Ram 2500/3500 2009-2018",
+  "usd": "31.8",
+  "reemp": "68049161AA (anterior)",
+  "nota": ""
+ },
+ "6505830AA": {
+  "desc": "Bulón brida autoblocante caliper M16x2x51",
+  "veh": "Dodge Ram 1500/2500/3500 2000-2008",
+  "usd": "9.9",
+  "reemp": "52010206AD",
+  "nota": "Discontinuado"
+ },
+ "6102067AA": {
+  "desc": "Bulón hexagonal con arandela",
+  "veh": "Chrysler PT Cruiser / Dodge Neon/Ram / Jeep Cherokee/Compass",
+  "usd": "2.36",
+  "reemp": "",
+  "nota": ""
+ },
+ "4864037": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web"
+ },
+ "6506379AA": {
+  "desc": "Tornillo Allen M12x85 soporte de motor",
+  "veh": "Chrysler PT Cruiser 2001-2005 2.4L",
+  "usd": "",
+  "reemp": "6508086AA",
+  "nota": "Sin precio"
+ },
+ "6036483AA": {
+  "desc": "Espárrago fijación eje trasero (plato de freno)",
+  "veh": "Dodge Dakota/Durango/Ram 1500 2002-2003",
+  "usd": "",
+  "reemp": "Sin precio",
+  "nota": ""
+ },
+ "5086704AA": {
+  "desc": "Tuerca de piñón (diferencial delantero)",
+  "veh": "Dodge/Ram 2500/3500 2003-2026",
+  "usd": "10.37",
+  "reemp": "",
+  "nota": ""
+ },
+ "5143696AA": {
+  "desc": "Pistón de caliper delantero",
+  "veh": "Jeep Grand Cherokee 2005-2010 / Commander 2006-2010",
+  "usd": "",
+  "reemp": "Sin precio",
+  "nota": ""
+ },
+ "6102252AA": {
+  "desc": "Tuerca autoblocante brida M16x2 (suspensión)",
+  "veh": "Dodge Ram/Durango / Jeep Liberty/Grand Cherokee 2001-2026",
+  "usd": "6.83",
+  "reemp": "",
+  "nota": ""
+ },
+ "5018238AB": {
+  "desc": "Buje/camisa guía de caliper",
+  "veh": "Chrysler/Dodge/Jeep/Ram varios (con ABS)",
+  "usd": "12.65",
+  "reemp": "",
+  "nota": ""
+ },
+ "6500165": {
+  "desc": "Tuerca brazo limpiaparabrisas",
+  "veh": "Chrysler/Dodge/Jeep varios 1991-2010",
+  "usd": "4.19",
+  "reemp": "",
+  "nota": ""
+ },
+ "5083669AA": {
+  "desc": "Deflector de aceite (oil slinger) eje delantero",
+  "veh": "Jeep Wrangler 2003-2018",
+  "usd": "7.27",
+  "reemp": "",
+  "nota": ""
+ },
+ "68005261AA": {
+  "desc": "O-ring unidad de transferencia (PTU)",
+  "veh": "Jeep Compass/Patriot 2007-2017 / Dodge Caliber 4x4",
+  "usd": "20.33",
+  "reemp": "",
+  "nota": ""
+ },
+ "5027973AA": {
+  "desc": "Capuchón/buje de capot",
+  "veh": "Chrysler PT Cruiser 2001-2010",
+  "usd": "2.8",
+  "reemp": "",
+  "nota": "Discontinuado (precio de lista)"
+ },
+ "5011984AA": {
+  "desc": "Sello de pistón de caliper trasero",
+  "veh": "Jeep Grand Cherokee 1999-2004",
+  "usd": "10.23",
+  "reemp": "",
+  "nota": ""
+ },
+ "5019020AB": {
+  "desc": "Retén de entrada (caja de transferencia / caja automática)",
+  "veh": "Dodge Dakota/Durango/Ram / Jeep Cherokee/Liberty/Wrangler 2001-2025",
+  "usd": "21.85",
+  "reemp": "",
+  "nota": ""
+ },
+ "5096861AA": {
+  "desc": "Tapón de expansión (caja manual 6 vel.)",
+  "veh": "Jeep Wrangler/Liberty / Dodge Nitro / Crossfire 2004-2014",
+  "usd": "15.88",
+  "reemp": "5096861AB",
+  "nota": ""
+ },
+ "68237720AA": {
+  "desc": "Retén de piñón diferencial trasero",
+  "veh": "Ram 2500/3500/5500 2014-2026",
+  "usd": "46.21",
+  "reemp": "",
+  "nota": ""
+ },
+ "5143714AA": {
+  "desc": "Retén de entrada caja de transferencia",
+  "veh": "Jeep Grand Cherokee/Liberty/Wrangler / Dodge Durango 2005-2025",
+  "usd": "35.42",
+  "reemp": "",
+  "nota": ""
+ },
+ "52070339AC": {
+  "desc": "Retén de piñón diferencial trasero",
+  "veh": "Jeep Grand Cherokee/Liberty/Commander / Dodge Dakota/Nitro/Durango 2001-2012",
+  "usd": "23.6",
+  "reemp": "",
+  "nota": ""
+ },
+ "52108428AB": {
+  "desc": "Retén eje de salida (carcasa extensión caja automática)",
+  "veh": "Chrysler 300 / Dodge Charger/Challenger/Durango / Jeep 2003-2020",
+  "usd": "18.82",
+  "reemp": "",
+  "nota": ""
+ },
+ "52067595": {
+  "desc": "Retén de piñón diferencial",
+  "veh": "Jeep Cherokee 1997-2001 / Dodge Dakota / Ram Van",
+  "usd": "21.02",
+  "reemp": "",
+  "nota": ""
+ },
+ "4797334": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Revisar código (¿4797734 varilla limpiaparabrisas Caravan?)"
+ },
+ "53021974AA": {
+  "desc": "Retén de válvula (guía)",
+  "veh": "Dodge Dakota/Durango/Nitro/Ram / Jeep Liberty/Grand Cherokee/Commander 2001-2012 3.7/4.7",
+  "usd": "8.16",
+  "reemp": "",
+  "nota": ""
+ },
+ "4897125AA": {
+  "desc": "Kit O-rings inyector de combustible",
+  "veh": "Chrysler/Dodge/Jeep varios",
+  "usd": "17",
+  "reemp": "",
+  "nota": ""
+ },
+ "4753095AA": {
+  "desc": "Junta carcasa caja automática 9 vel.",
+  "veh": "Jeep Cherokee 2014-2017 / Chrysler 200 2015 / Pacifica 2017",
+  "usd": "",
+  "reemp": "4753095AB",
+  "nota": "Sin precio"
+ },
+ "4423898": {
+  "desc": "Tornillo regulador de freno trasero (derecho)",
+  "veh": "Jeep Wrangler/Cherokee / Dodge Dakota/Caravan 1991-2006",
+  "usd": "4.47",
+  "reemp": "",
+  "nota": "Izquierdo: 4423899"
+ },
+ "5003795AA": {
+  "desc": "Guardapolvo pistón de freno delantero",
+  "veh": "Dodge Dakota/Durango 1999-2003",
+  "usd": "",
+  "reemp": "",
+  "nota": "Discontinuado; sin precio"
+ },
+ "5003796AA": {
+  "desc": "Sello de pistón de caliper delantero",
+  "veh": "Dodge Dakota/Durango 1999-2003",
+  "usd": "20",
+  "reemp": "",
+  "nota": ""
+ },
+ "68078867AA": {
+  "desc": "Kit de herrajes sensor TPMS (presión de neumáticos)",
+  "veh": "Chrysler 200/PT Cruiser/Town & Country / Dodge Caliber/Journey/Avenger / Jeep Compass/Patriot",
+  "usd": "36.41",
+  "reemp": "",
+  "nota": ""
+ },
+ "650774644": {
+  "desc": "Posible: bulón de múltiple de escape 6507746AA (verificar)",
+  "veh": "Chrysler/Dodge/Jeep/Ram 2003-2015 4.7/5.7",
+  "usd": "3.73",
+  "reemp": "6507746AA",
+  "nota": "Código escrito 650774644; se tomó como 6507746AA"
+ },
+ "5179511AA": {
+  "desc": "Cilindro de llave de encendido",
+  "veh": "Chrysler/Dodge/Jeep 2006-2018 (Compass, Wrangler, Liberty, Avenger, Caliber)",
+  "usd": "54.95",
+  "reemp": "",
+  "nota": ""
+ },
+ "5066246AA": {
+  "desc": "Clip antirruido de freno delantero (lado entrada)",
+  "veh": "Dodge Ram 1500/2500/3500 2001-2007",
+  "usd": "6.99",
+  "reemp": "",
+  "nota": ""
+ },
+ "5262310": {
+  "desc": "Adaptador catadióptrico paragolpes trasero (derecho)",
+  "veh": "Jeep Grand Cherokee 1994-1996",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin precio"
+ },
+ "5262311": {
+  "desc": "Adaptador catadióptrico paragolpes trasero (izquierdo)",
+  "veh": "Jeep Grand Cherokee 1994-1996",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin precio"
+ },
+ "4777042AB": {
+  "desc": "Sello de tubo de bujía (tapa de cilindros)",
+  "veh": "Chrysler 300/Pacifica/Sebring/Town & Country / Dodge Neon/Charger/Journey/Nitro 1999-2011",
+  "usd": "10.19",
+  "reemp": "",
+  "nota": ""
+ },
+ "52852924AA": {
+  "desc": "Sello pistón embrague delantero (exterior) caja automática 46RE/47RE",
+  "veh": "Dodge Ram 1500/2500/3500 / Durango 2001-2005",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin precio"
+ },
+ "2881687": {
+  "desc": "Tornillo regulador de freno trasero",
+  "veh": "Jeep Cherokee/Grand Cherokee/Liberty / Dodge Dakota/Durango/D150 1986-2003",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin precio; posible reemplazo 4713356AB"
+ },
+ "486087AD": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web (revisar código)"
+ },
+ "68078294AB": {
+  "desc": "Placa de retención lavafaros",
+  "veh": "Jeep Grand Cherokee 2011-2013",
+  "usd": "24.06",
+  "reemp": "",
+  "nota": "Discontinuado en algunas versiones"
+ },
+ "55255234": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web"
+ },
+ "4399791": {
+  "desc": "Catadióptrico (reflector) de paragolpes trasero",
+  "veh": "Jeep Liberty 2002-2007 / Dodge Caravan 1990",
+  "usd": "10.47",
+  "reemp": "",
+  "nota": ""
+ },
+ "83500544": {
+  "desc": "Resorte de horquilla caja manual",
+  "veh": "Jeep Wrangler/Cherokee/J10 / Dodge Dakota 1985-2002",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin precio"
+ },
+ "68001367AB": {
+  "desc": "Lente luz de patente (izquierda)",
+  "veh": "Jeep Compass/Patriot 2007-2017",
+  "usd": "37.57",
+  "reemp": "",
+  "nota": ""
+ },
+ "68001366AB": {
+  "desc": "Lente luz de patente (derecha)",
+  "veh": "Jeep Compass/Patriot 2007-2017",
+  "usd": "",
+  "reemp": "",
+  "nota": "MSRP 51.70 USD; sin precio de venta"
+ },
+ "68084176": {
+  "desc": "Aislador inferior de radiador",
+  "veh": "Jeep Grand Cherokee 2011-2021 / Dodge Durango 2011-2023",
+  "usd": "18.11",
+  "reemp": "68084176AA",
+  "nota": ""
+ },
+ "5086695AA": {
+  "desc": "Bulón traba regulador de rodamiento diferencial",
+  "veh": "Ram 1500/2500/3500 2003-2018",
+  "usd": "9.09",
+  "reemp": "",
+  "nota": ""
+ },
+ "6034804": {
+  "desc": "Tapón de block (tapa de agua) 1.39\"",
+  "veh": "Chrysler/Dodge/Jeep varios (PT Cruiser, Dakota, Durango, Ram, Neon)",
+  "usd": "3.01",
+  "reemp": "6034804AB",
+  "nota": ""
+ },
+ "52854039AB": {
+  "desc": "Arandela de empuje portasatélites caja automática 48RE",
+  "veh": "Dodge Ram 2500/3500 5.9 Cummins 2003-2007",
+  "usd": "9.09",
+  "reemp": "",
+  "nota": "Precio de la versión AA"
+ },
+ "4723160": {
+  "desc": "Buje de biela",
+  "veh": "Jeep Cherokee 1995-1999 2.5/4.0",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin precio"
+ },
+ "4412261": {
+  "desc": "Resorte de retorno pistón embrague low/reverse (caja 41TE)",
+  "veh": "Chrysler/Dodge 1991-2004 (Caravan, Voyager, Sebring, 300M)",
+  "usd": "17.17",
+  "reemp": "",
+  "nota": ""
+ },
+ "53013775AB": {
+  "desc": "Tapa de llenado de aceite",
+  "veh": "Chrysler 300 / Dodge Avenger/Durango / Jeep Compass / Ram 2500/3500 2005-2021",
+  "usd": "11.65",
+  "reemp": "",
+  "nota": ""
+ },
+ "4683656": {
+  "desc": "Tapa depósito de líquido de frenos (bomba)",
+  "veh": "Chrysler/Dodge/Jeep 1996-2013",
+  "usd": "23.07",
+  "reemp": "4683656AB",
+  "nota": ""
+ },
+ "4893232AA": {
+  "desc": "Tapa de llenado de aceite (3.0/3.6 V6)",
+  "veh": "Chrysler/Dodge/Jeep/Ram 2013-2024",
+  "usd": "15.49",
+  "reemp": "",
+  "nota": ""
+ },
+ "55056382AA": {
+  "desc": "Tapa de depósito recuperador de refrigerante",
+  "veh": "Dodge Journey/Dakota / Jeep Wrangler/Grand Cherokee/Commander / Ram 2005-2020",
+  "usd": "20",
+  "reemp": "",
+  "nota": ""
+ },
+ "4882793": {
+  "desc": "Kit de cruceta (junta universal)",
+  "veh": "Jeep Wrangler/Cherokee/Grand Cherokee / Dodge Dakota/Durango",
+  "usd": "67.5",
+  "reemp": "5015694AB",
+  "nota": ""
+ },
+ "8016665AA": {
+  "desc": "Kit de cruceta (junta universal)",
+  "veh": "Dodge Ram 2500/3500 2003-2009",
+  "usd": "26.05",
+  "reemp": "",
+  "nota": "Listado como V8016665AA"
+ },
+ "68055260AB": {
+  "desc": "Rodamiento eje de salida delantero caja de transferencia",
+  "veh": "Ram 2500/3500/5500 2013-2023",
+  "usd": "45.89",
+  "reemp": "",
+  "nota": ""
+ },
+ "68055334AB": {
+  "desc": "Rodamiento eje de salida caja de transferencia",
+  "veh": "Ram 1500 2015-2021 / Dodge Charger / Chrysler 300 AWD",
+  "usd": "22",
+  "reemp": "",
+  "nota": ""
+ },
+ "4746155": {
+  "desc": "Rodamiento engranaje de entrada caja de transferencia (231/242)",
+  "veh": "Jeep Cherokee/Grand Cherokee/Liberty/Wrangler / Dodge Dakota/Ram",
+  "usd": "70.15",
+  "reemp": "",
+  "nota": ""
+ },
+ "83503507": {
+  "desc": "Rodamiento eje de entrada caja de transferencia (231/242/245)",
+  "veh": "Jeep Grand Cherokee/Liberty/Cherokee / Dodge Dakota/Ram/Durango",
+  "usd": "109.88",
+  "reemp": "",
+  "nota": ""
+ },
+ "5127828AA": {
+  "desc": "Seguro (anillo) de cruceta cardán",
+  "veh": "Dodge Ram 2500/3500 2003-2009",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin precio; reemplazo 68003518AA"
+ },
+ "53022087AA": {
+  "desc": "Válvula de admisión (5.7 Hemi)",
+  "veh": "Dodge Ram 1500/Charger/Challenger / Jeep Grand Cherokee 2009-2026",
+  "usd": "18.51",
+  "reemp": "53022087AD",
+  "nota": ""
+ },
+ "53022088AB": {
+  "desc": "Válvula de escape (5.7 Hemi)",
+  "veh": "Dodge Challenger/Charger/Durango/Ram / Jeep Grand Cherokee / Chrysler 300 2009-2017",
+  "usd": "26",
+  "reemp": "53022088AD",
+  "nota": ""
+ },
+ "5175981AA": {
+  "desc": "Kit cojinetes axiales de cigüeñal (3.3/3.8 V6)",
+  "veh": "Dodge Grand Caravan / Chrysler Town & Country/Pacifica / Jeep Wrangler 3.8",
+  "usd": "20.8",
+  "reemp": "",
+  "nota": ""
+ },
+ "5159157AA": {
+  "desc": "Termostato de refrigerante (kit)",
+  "veh": "Chrysler 300 / Dodge Charger/Magnum 2006-2010",
+  "usd": "23.3",
+  "reemp": "68237102AA",
+  "nota": ""
+ },
+ "83500300AC": {
+  "desc": "Kit cojinetes de biela estándar (4.0 L6)",
+  "veh": "Jeep Wrangler/Cherokee/Grand Cherokee 1986-2006",
+  "usd": "17",
+  "reemp": "",
+  "nota": ""
+ },
+ "4720890": {
+  "desc": "Cojinete de bancada central .125mm (sobremedida)",
+  "veh": "Jeep Cherokee 1995-1999 2.5/4.0",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin precio"
+ },
+ "5175443AA": {
+  "desc": "Tapón de tapa de cilindros (izquierda)",
+  "veh": "Jeep Grand Cherokee 2007 3.0 diésel / Dodge Sprinter 2009",
+  "usd": "5",
+  "reemp": "",
+  "nota": ""
+ },
+ "5080302AB": {
+  "desc": "Retén (sujetador) de inyector de combustible",
+  "veh": "Chrysler PT Cruiser 2.4 2004-2008 / Dodge Sprinter 2.7 diésel",
+  "usd": "13.11",
+  "reemp": "",
+  "nota": "Discontinuado"
+ },
+ "6506587AA": {
+  "desc": "Tuerca hexagonal con arandela M16x1.5 (suspensión)",
+  "veh": "Jeep Grand Cherokee / Dodge Durango / Ram 1500 2011-2024",
+  "usd": "7.74",
+  "reemp": "",
+  "nota": ""
  }
 }
