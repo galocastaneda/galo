@@ -167,13 +167,6 @@
   "reemp": " 5116279AE",
   "nota": ""
  },
- "CEBALISIAB": {
-  "desc": "No identificado (código probablemente mal transcripto)",
-  "veh": "",
-  "usd": "",
-  "reemp": "",
-  "nota": "Revisar código"
- },
  "5058566AG": {
   "desc": "Manguera inferior de radiador (salida)",
   "veh": "Dodge Journey 2011-2012 2.4L",
@@ -362,13 +355,6 @@
   "usd": "281",
   "reemp": "5171101AC",
   "nota": ""
- },
- "68P43734AA": {
-  "desc": "No identificado (código 68P = manual/literatura)",
-  "veh": "",
-  "usd": "",
-  "reemp": "",
-  "nota": "Sin datos en la web"
  },
  "68211336AB": {
   "desc": "Bocina con soporte",
@@ -559,26 +545,12 @@
   "reemp": "55399209AB",
   "nota": ""
  },
- "520795013ITD": {
-  "desc": "No identificado (¿52079501?)",
-  "veh": "",
-  "usd": "",
-  "reemp": "",
-  "nota": "Revisar código"
- },
  "82212019AB": {
   "desc": "Barreros delanteros moldeados (par)",
   "veh": "Jeep Grand Cherokee WK2 2011-2014",
   "usd": "65",
   "reemp": "82212019AE",
   "nota": "Accesorio Mopar"
- },
- "52079580XJ": {
-  "desc": "Manguera depósito de refrigerante a bomba de agua",
-  "veh": "Jeep Cherokee XJ 1997-2001",
-  "usd": "",
-  "reemp": "",
-  "nota": ""
  },
  "55155137": {
   "desc": "Faro antiniebla izquierdo",
@@ -1490,13 +1462,6 @@
   "reemp": "",
   "nota": "Código incompleto (¿68192995AA, portadiferencial Dart/Compass?)"
  },
- "68P28582AA": {
-  "desc": "Posible 68028582AA: bomba lavafaros (verificar)",
-  "veh": "Chrysler/Dodge 2007-2016",
-  "usd": "135",
-  "reemp": "",
-  "nota": "Revisar código: 68P suele ser manual/literatura"
- },
  "68340261AB": {
   "desc": "Kit rodamiento interior piñón (diferencial trasero)",
   "veh": "Ram 1500 2011-2026",
@@ -1790,13 +1755,6 @@
   "usd": "22.58",
   "reemp": "68228480AA",
   "nota": ""
- },
- "46E7078AB": {
-  "desc": "No identificado",
-  "veh": "",
-  "usd": "",
-  "reemp": "",
-  "nota": "Revisar código (¿4627978AB aislante espuma Ram?)"
  },
  "5086864AA": {
   "desc": "Junta del turbo",
@@ -3085,5 +3043,488 @@
   "usd": "7.46",
   "reemp": "",
   "nota": ""
+ },
+ "52079580": {
+  "desc": "Manguera depósito de refrigerante a bomba de agua",
+  "veh": "Jeep Cherokee XJ 1997-2001",
+  "usd": "",
+  "reemp": "",
+  "nota": ""
+ },
+ "CEBAL151AB": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web (cerradura delantera derecha Journey, según la libreta)"
+ },
+ "68043734AA": {
+  "desc": "Máquina levantavidrios puerta delantera derecha",
+  "veh": "Dodge Journey 2009-2020",
+  "usd": "64.98",
+  "reemp": "",
+  "nota": ""
+ },
+ "52079501": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web (manguera enfriador aire WJ 99-04, según la libreta)"
+ },
+ "68028582AA": {
+  "desc": "Bomba lavafaros",
+  "veh": "Chrysler Sebring/Town & Country / Dodge Avenger/Grand Caravan 2007-2016",
+  "usd": "99.9",
+  "reemp": "",
+  "nota": "Discontinuado"
+ },
+ "4637078AB": {
+  "desc": "Kit de sellos de embrague caja automática 46RE/48RE",
+  "veh": "Dodge Ram 2500 / Durango 2003-2004",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin precio"
+ },
+ "1SV08DX9AB": {
+  "desc": "Cinturón de seguridad delantero derecho",
+  "veh": "Dodge Journey 2011",
+  "usd": "247",
+  "reemp": "68768711AA",
+  "nota": ""
+ },
+ "1HS06SZ5AA": {
+  "desc": "Posible: aro embellecedor de palanca de cambios (verificar)",
+  "veh": "Ram 1500/2500/3500 2013-2015",
+  "usd": "",
+  "reemp": "",
+  "nota": "Código no encontrado; parecido a 1HS06SZ6AA"
+ },
+ "52079884": {
+  "desc": "Aislador inferior de radiador (x2)",
+  "veh": "Jeep Wrangler/Grand Cherokee/Liberty/Commander / Dodge Nitro 1999-2025",
+  "usd": "20.21",
+  "reemp": "52079884AA",
+  "nota": ""
+ },
+ "1BG4S1DUAA": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web (protector asiento eléctrico, según la libreta)"
+ },
+ "68059647AA": {
+  "desc": "Máquina levantavidrios puerta trasera izquierda",
+  "veh": "Jeep Liberty 2003-2006",
+  "usd": "113",
+  "reemp": "",
+  "nota": "Discontinuado"
+ },
+ "68059646AA": {
+  "desc": "Máquina levantavidrios puerta trasera derecha",
+  "veh": "Jeep Liberty 2003-2006",
+  "usd": "",
+  "reemp": "",
+  "nota": "Discontinuado; MSRP 199 USD"
+ },
+ "4879432AH": {
+  "desc": "Motor limpiaparabrisas con varillaje",
+  "veh": "Jeep Patriot/Compass 2007-2017 2.0/2.4",
+  "usd": "165.39",
+  "reemp": "",
+  "nota": ""
+ },
+ "K68266927AB": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web (faro giro y estacionamiento izq Compass 2017-2021, según la libreta)"
+ },
+ "K6CY58LXHAA": {
+  "desc": "Comando de climatización (A/C y calefacción)",
+  "veh": "Jeep Renegade 2015-2018 1.4/2.4",
+  "usd": "275.41",
+  "reemp": "6LW59LXHAA",
+  "nota": "Listado como 6CY58LXHAA"
+ },
+ "735599431": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web (parece número Fiat; marco luz aux Renegade según la libreta)"
+ },
+ "68295132": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web (manguera salida radiador Renegade/Toro según la libreta)"
+ },
+ "68295060AA": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web (manguera radiador Renegade según la libreta)"
+ },
+ "68245122AA": {
+  "desc": "Conducto de aire al piso izquierdo (calefacción)",
+  "veh": "Jeep Renegade 2015-2018",
+  "usd": "39.67",
+  "reemp": "",
+  "nota": ""
+ },
+ "5273429AC": {
+  "desc": "Caño de bomba de embrague (cilindro maestro)",
+  "veh": "Jeep Compass/Patriot / Dodge Caliber/Avenger / Chrysler 200/Sebring 2007-2017",
+  "usd": "54.35",
+  "reemp": "5273429AE",
+  "nota": ""
+ },
+ "1CH94WS2A": {
+  "desc": "Moldura puerta delantera derecha",
+  "veh": "Jeep Patriot 2007",
+  "usd": "104.4",
+  "reemp": "1CH94WS2AB",
+  "nota": "Código completo 1CH94WS2AA"
+ },
+ "53294207": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web (frente paragolpe superior Compass, según la libreta)"
+ },
+ "1RW84XDV": {
+  "desc": "Posible: tapa embellecedora de asiento derecho (verificar)",
+  "veh": "Dodge Caliber 2011 / Jeep Compass",
+  "usd": "",
+  "reemp": "",
+  "nota": "Código completo 1RW84XDVAA; sin precio"
+ },
+ "1RX09XDV": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web (plástico asiento Compass, según la libreta)"
+ },
+ "1RW8XDV": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Código incompleto en la libreta (plástico Compass)"
+ },
+ "55360964AC": {
+  "desc": "Burlete de puerta a carrocería",
+  "veh": "Jeep Liberty 2002-2007",
+  "usd": "",
+  "reemp": "",
+  "nota": "Discontinuado; sin precio"
+ },
+ "5074657AC": {
+  "desc": "Burlete canal de vidrio puerta delantera izquierda",
+  "veh": "Jeep Compass 2007-2017",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin precio; reemplazo 5074657AF"
+ },
+ "5058489AF": {
+  "desc": "Manguera inferior de radiador (salida)",
+  "veh": "Jeep Compass/Patriot / Dodge Caliber 2007-2017 1.8/2.0/2.4",
+  "usd": "145",
+  "reemp": "",
+  "nota": ""
+ },
+ "53331932": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web (manguera radiador Renegade/Compass, según la libreta)"
+ },
+ "4805857AA": {
+  "desc": "Faro antiniebla delantero",
+  "veh": "Jeep Compass/Patriot / Dodge Caliber/Charger/Nitro/Caravan / Chrysler 2004-2009",
+  "usd": "103.9",
+  "reemp": "4805857AB",
+  "nota": ""
+ },
+ "5026988AB": {
+  "desc": "Bocina (tono agudo) con soporte",
+  "veh": "Jeep Patriot/Compass / Dodge Caliber 2007-2012",
+  "usd": "48.41",
+  "reemp": "5026988AC",
+  "nota": ""
+ },
+ "4589416A": {
+  "desc": "Cerradura puerta delantera derecha",
+  "veh": "Jeep Compass/Patriot / Dodge Caliber 2007-2008",
+  "usd": "144",
+  "reemp": "4589416AG",
+  "nota": "Sufijo ilegible en la libreta"
+ },
+ "5191228A": {
+  "desc": "Soporte (adaptador) de caliper",
+  "veh": "Jeep Compass/Patriot / Dodge Caliber / Chrysler 200/Sebring 2007-2017",
+  "usd": "46.02",
+  "reemp": "",
+  "nota": "Código completo 5191228AA"
+ },
+ "82211382A": {
+  "desc": "Adaptador portabola de enganche 1-1/4\" (accesorio)",
+  "veh": "Jeep Compass MK 2007-2017",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin precio; reemplazo 82213551"
+ },
+ "5058156AF": {
+  "desc": "Depósito recuperador de refrigerante (bidón)",
+  "veh": "Jeep Compass/Patriot / Dodge Caliber 2007-2017",
+  "usd": "93.32",
+  "reemp": "5058156AI",
+  "nota": ""
+ },
+ "5511134": {
+  "desc": "Posible: comando de A/C y calefacción 55111133 (verificar)",
+  "veh": "Jeep Compass/Patriot 2010-2017",
+  "usd": "161",
+  "reemp": "",
+  "nota": "Código incompleto en la libreta"
+ },
+ "4884697": {
+  "desc": "Tubo de entrada de agua (refrigerante) 2.4",
+  "veh": "Jeep Compass/Patriot / Dodge Journey/Caliber/Avenger / Chrysler 200 2007-2020",
+  "usd": "65.08",
+  "reemp": "4884697AB",
+  "nota": ""
+ },
+ "OXU80WS2": {
+  "desc": "Manija exterior puerta derecha",
+  "veh": "Jeep Compass 2007-2017",
+  "usd": "103.67",
+  "reemp": "XU80WS2AG",
+  "nota": "Código completo XU80WS2A_ (la O inicial sobra)"
+ },
+ "4797695": {
+  "desc": "Bomba lavaparabrisas",
+  "veh": "Jeep Wrangler / Dodge Caravan/Durango / Chrysler Town & Country 1996-2002",
+  "usd": "97.18",
+  "reemp": "",
+  "nota": "Discontinuado"
+ },
+ "68148047AC": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web (módulo airbag Liberty 2011-2012, según la libreta)"
+ },
+ "68002898": {
+  "desc": "Motor levantavidrios delantero derecho",
+  "veh": "Jeep Compass/Patriot 2007-2017",
+  "usd": "68.22",
+  "reemp": "68002898AA",
+  "nota": ""
+ },
+ "5183204AA": {
+  "desc": "Sensor de nivel de combustible / módulo bomba auxiliar",
+  "veh": "Jeep Patriot 2007-2017 / Compass 2015-2017",
+  "usd": "117",
+  "reemp": "5183204AB",
+  "nota": ""
+ },
+ "5150783AB": {
+  "desc": "Módulo de control de motor (ECU/PCM) 3.6 V6",
+  "veh": "Jeep Wrangler 2014 / Dodge Challenger 2014",
+  "usd": "657",
+  "reemp": "",
+  "nota": "Con retorno de casco (core)"
+ },
+ "5105669AC": {
+  "desc": "Soporte (taco) de motor/caja",
+  "veh": "Dodge Caliber 2007 / Jeep Compass/Patriot 1.8/2.0/2.4",
+  "usd": "120.7",
+  "reemp": "68149266AA",
+  "nota": ""
+ },
+ "4892831AA": {
+  "desc": "Juego de rotores de bomba de aceite (3.3/3.8 V6)",
+  "veh": "Jeep Wrangler 3.8 / Dodge Caravan / Chrysler Town & Country/Pacifica 2005-2011",
+  "usd": "85.79",
+  "reemp": "",
+  "nota": ""
+ },
+ "5142798AA": {
+  "desc": "Tensor de correa",
+  "veh": "Jeep Liberty 2005-2006 2.8 diésel/3.7",
+  "usd": "117.16",
+  "reemp": "",
+  "nota": ""
+ },
+ "56040691AD": {
+  "desc": "Botonera levantavidrios y traba (conductor)",
+  "veh": "Jeep Compass/Patriot / Dodge Caliber 2007-2010",
+  "usd": "90.72",
+  "reemp": "56046219AA",
+  "nota": ""
+ },
+ "56029360AC": {
+  "desc": "Módulo de presión de neumáticos delantero derecho",
+  "veh": "Jeep Liberty / Dodge Nitro 2007-2012",
+  "usd": "190.4",
+  "reemp": "",
+  "nota": ""
+ },
+ "68145053AA": {
+  "desc": "Kit de cruceta (eje delantero)",
+  "veh": "Jeep Wrangler 2007-2018 / Gladiator",
+  "usd": "118.13",
+  "reemp": "68476678AA",
+  "nota": ""
+ },
+ "68269094AB": {
+  "desc": "Tope de goma de capot",
+  "veh": "Chrysler Pacifica / Jeep Compass 2017 en adelante",
+  "usd": "3.79",
+  "reemp": "68483908AA",
+  "nota": ""
+ },
+ "4686353": {
+  "desc": "Sensor de posición de árbol de levas",
+  "veh": "Jeep Wrangler 2007 3.8 / Dodge Caravan / Chrysler Town & Country/Pacifica",
+  "usd": "81.56",
+  "reemp": "",
+  "nota": "Discontinuado"
+ },
+ "57010053AB": {
+  "desc": "Tercer stop (luz de freno alta) de portón con pico lavador",
+  "veh": "Jeep Liberty 2008-2012",
+  "usd": "104.23",
+  "reemp": "",
+  "nota": ""
+ },
+ "68186643": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web (módulo airbag acompañante Compass/Patriot 2011-2014, según la libreta)"
+ },
+ "5191239AA": {
+  "desc": "Caliper delantero izquierdo",
+  "veh": "Jeep Compass/Patriot / Dodge Caliber / Chrysler 200 2007-2017",
+  "usd": "114",
+  "reemp": "R5191239AB",
+  "nota": "En la libreta figura como usado"
+ },
+ "68357598AF": {
+  "desc": "Módulo ABS",
+  "veh": "Jeep Compass 2017-2018",
+  "usd": "313.95",
+  "reemp": "",
+  "nota": ""
+ },
+ "68265347AA": {
+  "desc": "Airbag de asiento delantero izquierdo (conductor)",
+  "veh": "Jeep Renegade 2015-2019",
+  "usd": "770.66",
+  "reemp": "",
+  "nota": ""
+ },
+ "68246453AA": {
+  "desc": "Maza con rodamiento",
+  "veh": "Jeep Renegade 2015-2019 / Fiat 500X",
+  "usd": "133.88",
+  "reemp": "68526147AA",
+  "nota": ""
+ },
+ "68296292AF": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web (central eléctrica Compass 2017-2021, según la libreta)"
+ },
+ "55037533AG": {
+  "desc": "Comando de A/C y calefacción",
+  "veh": "Jeep Liberty 2005-2007",
+  "usd": "278.36",
+  "reemp": "",
+  "nota": "Discontinuado"
+ },
+ "68140324AA": {
+  "desc": "Faro antiniebla delantero",
+  "veh": "Jeep Compass 2011-2017 / Dodge Dart 2013-2016",
+  "usd": "60.73",
+  "reemp": "",
+  "nota": ""
+ },
+ "5066050AC": {
+  "desc": "Brida (yugo) del diferencial delantero",
+  "veh": "Jeep Liberty 2002-2007",
+  "usd": "",
+  "reemp": "",
+  "nota": "Discontinuado; sin precio"
+ },
+ "68018105AA": {
+  "desc": "Módulo (resistencia) del motor de calefacción",
+  "veh": "Jeep Compass/Wrangler / Dodge Journey/Avenger/Caliber / Chrysler Sebring 2007-2018",
+  "usd": "207",
+  "reemp": "",
+  "nota": ""
+ },
+ "68247010AA": {
+  "desc": "Módulo BCM (control de carrocería)",
+  "veh": "Jeep Renegade",
+  "usd": "",
+  "reemp": "",
+  "nota": "Reemplazado por 68360797AA; sin precio"
+ },
+ "5273342AB": {
+  "desc": "Pomo de palanca de cambios (caja manual)",
+  "veh": "Jeep Compass/Patriot / Dodge Caliber 2007-2009",
+  "usd": "39.49",
+  "reemp": "",
+  "nota": "Discontinuado"
+ },
+ "68310630AA": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Sin datos en la web (cableado de nafta Renegade/Toro, según la libreta)"
+ },
+ "68091534AA": {
+  "desc": "Tapón de agujero de faro antiniebla",
+  "veh": "Jeep Patriot 2011-2017",
+  "usd": "5.99",
+  "reemp": "",
+  "nota": ""
+ },
+ "68229211AA": {
+  "desc": "Kit de fuelle (guardapolvo) de cardán",
+  "veh": "Jeep Wrangler 2008-2018 3.6/3.8",
+  "usd": "109.91",
+  "reemp": "68229211AB",
+  "nota": ""
+ },
+ "56029465AC": {
+  "desc": "Sensor de presión de neumáticos (TPMS)",
+  "veh": "Jeep Wrangler/Liberty / Dodge Durango / Chrysler Aspen 2007-2017",
+  "usd": "106.43",
+  "reemp": "56029479AB",
+  "nota": ""
+ },
+ "A2C53184308": {
+  "desc": "No identificado",
+  "veh": "",
+  "usd": "",
+  "reemp": "",
+  "nota": "Número Continental, no Mopar (caja de fusibles Patriot según la libreta)"
  }
 }
